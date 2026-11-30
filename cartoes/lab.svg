@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="104" viewBox="0 0 270 104" role="img" aria-label="KCU Lab: O canal: homelab, IA local e programar com IA">
+<style>.t{font:700 17px 'Segoe UI',Ubuntu,sans-serif;fill:#ff7a3d}.d{font:400 12.5px 'Segoe UI',Ubuntu,sans-serif;fill:#c9d1d9}.s{font:600 11px 'Segoe UI',Ubuntu,sans-serif;fill:#8b949e}</style>
+<rect x=".5" y=".5" width="269" height="103" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="18" width="4" height="26" rx="2" fill="#ff7a3d"/>
+<text x="20" y="38" class="t">KCU Lab</text>
+<text x="20" y="62" class="d">O canal: homelab, IA local</text><text x="20" y="80" class="d">e programar com IA</text>
+<text x="250" y="38" text-anchor="end" class="s">abrir →</text>
+</svg>
