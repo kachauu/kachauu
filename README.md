@@ -9,38 +9,55 @@ e mostro como se faz: homelab, IA local e automação.
   <a href="#"><img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=kachauu&label=visitas&color=ff7a3d&style=flat-square" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/KCUServices/kcu-estudio"><img alt="KCU Estúdio: estúdio de vídeo com IA que corre no teu PC" src="./cartoes/estudio.svg" height="60"></a>
-  <a href="https://github.com/KCUServices"><img alt="KCU Services: ferramentas abertas para o PC, o homelab e a automação" src="./cartoes/services.svg" height="60"></a>
-  <a href="https://github.com/KCUuLAB"><img alt="KCU Lab: o canal de homelab, IA local e programar com IA" src="./cartoes/lab.svg" height="60"></a>
-</p>
-
 ---
 
 <h3 align="center">Linguagens</h3>
 <p align="center">
   <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40">&nbsp;
   <img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40">&nbsp;
+  <img alt="Node.js" title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40">&nbsp;
   <img alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40">&nbsp;
   <img alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40">&nbsp;
   <img alt="Rust" title="Rust" src="https://cdn.simpleicons.org/rust/dea584" height="40">&nbsp;
   <img alt="PowerShell" title="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="40">&nbsp;
-  <img alt="Bash" title="Bash" src="https://cdn.simpleicons.org/gnubash/89e051" height="40">
+  <img alt="Bash" title="Bash" src="https://cdn.simpleicons.org/gnubash/89e051" height="40">&nbsp;
+  <img alt="SQLite" title="SQLite" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="40">
 </p>
 
 <h3 align="center">IA e automação</h3>
 <p align="center">
   <img alt="Claude Code" title="Claude Code" src="https://cdn.simpleicons.org/claude/d97757" height="40">&nbsp;
-  <img alt="Ollama" title="Ollama (IA local)" src="https://cdn.simpleicons.org/ollama/8b949e" height="40">&nbsp;
-  <img alt="n8n" title="n8n" src="https://cdn.simpleicons.org/n8n/ea4b71" height="40">
+  <img alt="Gemini" title="Gemini" src="https://cdn.simpleicons.org/googlegemini/8e75b2" height="40">&nbsp;
+  <img alt="DeepSeek" title="DeepSeek" src="https://cdn.simpleicons.org/deepseek/4d6bfe" height="40">&nbsp;
+  <img alt="Ollama (IA local)" title="Ollama (IA local)" src="https://cdn.simpleicons.org/ollama/8b949e" height="40">&nbsp;
+  <img alt="LM Studio" title="LM Studio" src="https://cdn.simpleicons.org/lmstudio/8b949e" height="40">&nbsp;
+  <img alt="Hugging Face" title="Hugging Face" src="https://cdn.simpleicons.org/huggingface/ffd21e" height="40">&nbsp;
+  <img alt="NVIDIA" title="NVIDIA" src="https://cdn.simpleicons.org/nvidia/76b900" height="40">&nbsp;
+  <img alt="MiniMax" title="MiniMax" src="https://cdn.simpleicons.org/minimax/e73562" height="40">&nbsp;
+  <img alt="OpenCode" title="OpenCode" src="https://cdn.simpleicons.org/opencode/8b949e" height="40">&nbsp;
+  <img alt="n8n" title="n8n" src="https://cdn.simpleicons.org/n8n/ea4b71" height="40">&nbsp;
+  <img alt="GitHub Actions" title="GitHub Actions" src="https://cdn.simpleicons.org/githubactions/2088ff" height="40">&nbsp;
+  <img alt="Discord (bots)" title="Discord (bots)" src="https://cdn.simpleicons.org/discord/5865f2" height="40">&nbsp;
+  <img alt="FFmpeg" title="FFmpeg" src="https://cdn.simpleicons.org/ffmpeg/5cb85c" height="40">
 </p>
 
 <h3 align="center">Infraestrutura</h3>
 <p align="center">
   <img alt="Proxmox" title="Proxmox" src="https://cdn.simpleicons.org/proxmox/e57000" height="40">&nbsp;
   <img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40">&nbsp;
+  <img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40">&nbsp;
+  <img alt="Debian" title="Debian" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" height="40">&nbsp;
+  <img alt="Windows" title="Windows" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" height="40">&nbsp;
+  <img alt="macOS" title="macOS" src="https://cdn.simpleicons.org/apple/8b949e" height="40">&nbsp;
   <img alt="Tailscale" title="Tailscale" src="https://cdn.simpleicons.org/tailscale/8b949e" height="40">&nbsp;
-  <img alt="Cloudflare Workers" title="Cloudflare Workers" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflareworkers/cloudflareworkers-original.svg" height="40">
+  <img alt="Cloudflare" title="Cloudflare" src="https://cdn.simpleicons.org/cloudflare/f38020" height="40">&nbsp;
+  <img alt="Cloudflare Workers" title="Cloudflare Workers" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflareworkers/cloudflareworkers-original.svg" height="40">&nbsp;
+  <img alt="NGINX" title="NGINX" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" height="40">&nbsp;
+  <img alt="Pi-hole" title="Pi-hole" src="https://cdn.simpleicons.org/pihole/96060c" height="40">&nbsp;
+  <img alt="Syncthing" title="Syncthing" src="https://cdn.simpleicons.org/syncthing/0891d1" height="40">&nbsp;
+  <img alt="Uptime Kuma" title="Uptime Kuma" src="https://cdn.simpleicons.org/uptimekuma/5cdd8b" height="40">&nbsp;
+  <img alt="Git" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40">&nbsp;
+  <img alt="GitHub" title="GitHub" src="https://cdn.simpleicons.org/github/8b949e" height="40">
 </p>
 
 ---
