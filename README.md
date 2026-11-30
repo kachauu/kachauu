@@ -27,17 +27,17 @@ e mostro como se faz: homelab, IA local e automação.
 <h3 align="center">IA e automação</h3>
 <p align="center">
   <img alt="Claude Code" title="Claude Code" src="https://cdn.simpleicons.org/claude/d97757" height="40">&nbsp;
-  <img alt="ChatGPT" title="ChatGPT" src="./icones/chatgpt.svg" height="40">&nbsp;
+  <img alt="ChatGPT" title="ChatGPT" src="./icones/chatgpt.png" height="40">&nbsp;
   <img alt="Gemini" title="Gemini" src="https://cdn.simpleicons.org/googlegemini/8e75b2" height="40">&nbsp;
   <img alt="DeepSeek" title="DeepSeek" src="https://cdn.simpleicons.org/deepseek/4d6bfe" height="40">&nbsp;
   <img alt="Ollama (IA local)" title="Ollama (IA local)" src="https://cdn.simpleicons.org/ollama/8b949e" height="40">&nbsp;
   <img alt="LM Studio" title="LM Studio" src="https://cdn.simpleicons.org/lmstudio/8b949e" height="40">&nbsp;
-  <img alt="ComfyUI" title="ComfyUI" src="./icones/comfyui.svg" height="40">&nbsp;
+  <img alt="ComfyUI" title="ComfyUI" src="./icones/comfyui.png" height="40">&nbsp;
   <img alt="Hugging Face" title="Hugging Face" src="https://cdn.simpleicons.org/huggingface/ffd21e" height="40">&nbsp;
   <img alt="NVIDIA" title="NVIDIA" src="https://cdn.simpleicons.org/nvidia/76b900" height="40">&nbsp;
   <img alt="MiniMax" title="MiniMax" src="https://cdn.simpleicons.org/minimax/e73562" height="40">&nbsp;
   <img alt="OpenCode" title="OpenCode" src="https://cdn.simpleicons.org/opencode/8b949e" height="40">&nbsp;
-  <img alt="Hermes (agente)" title="Hermes (agente)" src="./icones/hermes.svg" height="40">&nbsp;
+  <img alt="Hermes (agente)" title="Hermes (agente)" src="./icones/hermes.png" height="40">&nbsp;
   <img alt="n8n" title="n8n" src="https://cdn.simpleicons.org/n8n/ea4b71" height="40">&nbsp;
   <img alt="GitHub Actions" title="GitHub Actions" src="https://cdn.simpleicons.org/githubactions/2088ff" height="40">&nbsp;
   <img alt="Discord (bots)" title="Discord (bots)" src="https://cdn.simpleicons.org/discord/5865f2" height="40">&nbsp;
