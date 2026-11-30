@@ -10,9 +10,9 @@ e mostro como se faz: homelab, IA local e automação.
 </p>
 
 <p align="center">
-  <a href="https://github.com/KCUServices/kcu-estudio"><img alt="KCU Estúdio: estúdio de vídeo com IA que corre no teu PC" src="./cartoes/estudio.svg" height="104"></a>
-  <a href="https://github.com/KCUServices"><img alt="KCU Services: ferramentas abertas para o PC, o homelab e a automação" src="./cartoes/services.svg" height="104"></a>
-  <a href="https://github.com/KCUuLAB"><img alt="KCU Lab: o canal de homelab, IA local e programar com IA" src="./cartoes/lab.svg" height="104"></a>
+  <a href="https://github.com/KCUServices/kcu-estudio"><img alt="KCU Estúdio: estúdio de vídeo com IA que corre no teu PC" src="./cartoes/estudio.svg" height="60"></a>
+  <a href="https://github.com/KCUServices"><img alt="KCU Services: ferramentas abertas para o PC, o homelab e a automação" src="./cartoes/services.svg" height="60"></a>
+  <a href="https://github.com/KCUuLAB"><img alt="KCU Lab: o canal de homelab, IA local e programar com IA" src="./cartoes/lab.svg" height="60"></a>
 </p>
 
 ---

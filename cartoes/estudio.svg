@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="270" height="104" viewBox="0 0 270 104" role="img" aria-label="KCU Estúdio: Estúdio de vídeo com IA que corre no teu PC">
-<style>.t{font:700 17px 'Segoe UI',Ubuntu,sans-serif;fill:#ff7a3d}.d{font:400 12.5px 'Segoe UI',Ubuntu,sans-serif;fill:#c9d1d9}.s{font:600 11px 'Segoe UI',Ubuntu,sans-serif;fill:#8b949e}</style>
-<rect x=".5" y=".5" width="269" height="103" rx="12" fill="#0d1117" stroke="#30363d"/>
-<rect x="0" y="18" width="4" height="26" rx="2" fill="#ff7a3d"/>
-<text x="20" y="38" class="t">KCU Estúdio</text>
-<text x="20" y="62" class="d">Estúdio de vídeo com IA</text><text x="20" y="80" class="d">que corre no teu PC</text>
-<text x="250" y="38" text-anchor="end" class="s">abrir →</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60" role="img" aria-label="KCU Estúdio: Estúdio de vídeo com IA">
+<style>.t{font:700 14px 'Segoe UI',Ubuntu,sans-serif;fill:#ff7a3d}.d{font:400 11px 'Segoe UI',Ubuntu,sans-serif;fill:#c9d1d9}</style>
+<rect x=".5" y=".5" width="199" height="59" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="14" width="3" height="32" rx="1.5" fill="#ff7a3d"/>
+<text x="16" y="26" class="t">KCU Estúdio</text>
+<text x="16" y="44" class="d">Estúdio de vídeo com IA</text>
 </svg>
