@@ -1,68 +1,52 @@
-<div align="center">
+<h2 align="center">Olá 👋 sou o Gabriel</h2>
 
-# Olá, sou o Gabriel 👋
+<p align="center">
+Vibe coder. Construo ferramentas de vídeo com IA que correm no teu PC,<br/>
+e mostro como se faz: homelab, IA local e automação.
+</p>
 
-**Vibe coder · construo ferramentas de vídeo com IA que correm no teu PC**
+<p align="center">
+  <a href="#"><img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=kachauu&label=visitas&color=ff7a3d&style=flat-square" /></a>
+</p>
 
-Homelab · IA local · automação · Algarve, Portugal
-
-[![KCU Lab no YouTube](https://img.shields.io/badge/YouTube-KCU%20Lab-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@KCUuLab)
-[![KCU Services](https://img.shields.io/badge/Loja-KCU%20Services-ff7a3d?style=for-the-badge)](https://whop.com/kcu-services/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel%20Guerreiro-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gguerreiro232/)
-
-![Visitas ao perfil](https://komarev.com/ghpvc/?username=kachauu&label=visitas%20ao%20perfil&color=ff7a3d&style=flat-square)
-
-</div>
+<p align="center">
+  <a href="https://github.com/KCUServices/kcu-estudio"><img alt="KCU Estúdio: estúdio de vídeo com IA que corre no teu PC" src="./cartoes/estudio.svg" height="104"></a>
+  <a href="https://github.com/KCUServices"><img alt="KCU Services: ferramentas abertas para o PC, o homelab e a automação" src="./cartoes/services.svg" height="104"></a>
+  <a href="https://github.com/KCUuLAB"><img alt="KCU Lab: o canal de homelab, IA local e programar com IA" src="./cartoes/lab.svg" height="104"></a>
+</p>
 
 ---
 
-### 🚧 O que estou a construir
+<h3 align="center">Linguagens</h3>
+<p align="center">
+  <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40">&nbsp;
+  <img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40">&nbsp;
+  <img alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40">&nbsp;
+  <img alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40">&nbsp;
+  <img alt="Rust" title="Rust" src="https://cdn.simpleicons.org/rust/dea584" height="40">&nbsp;
+  <img alt="PowerShell" title="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="40">&nbsp;
+  <img alt="Bash" title="Bash" src="https://cdn.simpleicons.org/gnubash/89e051" height="40">
+</p>
 
-| | Projeto | O que é |
-|---|---|---|
-| 🎬 | **[KCU Estúdio](https://github.com/KCUServices/kcu-estudio)** | Um estúdio de vídeo com IA que corre no PC de quem o usa: ideias, guião, voz, legendas animadas, títulos 3D e de vidro, e um editor com linha do tempo. |
-| 🧰 | **[KCU Services](https://github.com/KCUServices)** | Ferramentas abertas para uso pessoal: abrir apps do PC no browser, manter o Windows a tratar de si, automações com aprovação no Discord, IA local. |
-| 🧪 | **[KCU Lab](https://github.com/KCUuLAB)** | O canal onde mostro como tudo isto é feito: homelab, IA local e programar com IA, em português. |
+<h3 align="center">IA e automação</h3>
+<p align="center">
+  <img alt="Claude Code" title="Claude Code" src="https://cdn.simpleicons.org/claude/d97757" height="40">&nbsp;
+  <img alt="Ollama" title="Ollama (IA local)" src="https://cdn.simpleicons.org/ollama/8b949e" height="40">&nbsp;
+  <img alt="n8n" title="n8n" src="https://cdn.simpleicons.org/n8n/ea4b71" height="40">
+</p>
 
-### 🧑‍💻 Como trabalho
+<h3 align="center">Infraestrutura</h3>
+<p align="center">
+  <img alt="Proxmox" title="Proxmox" src="https://cdn.simpleicons.org/proxmox/e57000" height="40">&nbsp;
+  <img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40">&nbsp;
+  <img alt="Tailscale" title="Tailscale" src="https://cdn.simpleicons.org/tailscale/8b949e" height="40">&nbsp;
+  <img alt="Cloudflare Workers" title="Cloudflare Workers" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflareworkers/cloudflareworkers-original.svg" height="40">
+</p>
 
-Programo com IA ao lado, do plano ao teste: escrevo o que quero, revejo cada passo e só publico o que passa nos testes. Tudo o que faço corre primeiro em casa, no meu homelab, antes de chegar a alguém.
+---
 
-### 🛠️ Com o que trabalho
-
-**Linguagens**
-
-![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-e34c26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-dea584?style=flat-square&logo=rust&logoColor=black)
-![PowerShell](https://img.shields.io/badge/PowerShell-012456?style=flat-square&logo=powershell&logoColor=white)
-
-**IA e automação**
-
-![Claude Code](https://img.shields.io/badge/Claude%20Code-d97757?style=flat-square&logo=claude&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-1f1f1f?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-ea4b71?style=flat-square&logo=n8n&logoColor=white)
-
-**Infraestrutura**
-
-![Proxmox](https://img.shields.io/badge/Proxmox-e57000?style=flat-square&logo=proxmox&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-f38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-### 📊 Linguagens que mais uso
-
-<img src="./linguagens.svg" alt="Linguagens que mais uso: Python 59 %, JavaScript 20 %, HTML 10 %, CSS 7 %, Rust 2 %, PowerShell 2 %" width="420">
-
-<sub>Medido em todo o código dos meus projetos, públicos e privados. Atualizado a 30/11/2026.</sub>
-
-### 📫 Onde me encontras
-
-- 📺 YouTube: [@KCUuLab](https://www.youtube.com/@KCUuLab)
-- 💼 LinkedIn: [Gabriel Guerreiro](https://www.linkedin.com/in/gguerreiro232/)
-- 🛒 Loja: [KCU Services](https://whop.com/kcu-services/)
-
-<sub>🇬🇧 I build local-first AI video tools and open utilities, and document the homelab behind them. Most of my writing is in Portuguese.</sub>
+<h3 align="center">O que mais escrevo</h3>
+<p align="center">
+  <img src="./linguagens.svg" alt="Python 59 %, JavaScript 20 %, HTML 10 %, CSS 7 %, Rust 2 %, PowerShell 2 %" width="420">
+</p>
+<p align="center"><sub>Medido em todo o código dos meus projetos, públicos e privados.</sub></p>
