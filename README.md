@@ -1,8 +1,7 @@
 <h2 align="center">Olá 👋 sou o Gabriel</h2>
 
 <p align="center">
-Vibe coder. Construo ferramentas de vídeo com IA que correm no teu PC,<br/>
-e mostro como se faz: homelab, IA local e automação.
+Beekeeper from Portugal and vibe coder: I build my own projects with AI and run a homelab at home.
 </p>
 
 <p align="center">
@@ -10,6 +9,23 @@ e mostro como se faz: homelab, IA local e automação.
 </p>
 
 ---
+
+<h3 align="center">Uso todos os dias</h3>
+<p align="center">
+  <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40">&nbsp;
+  <img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40">&nbsp;
+  <img alt="Rust" title="Rust" src="https://cdn.simpleicons.org/rust/dea584" height="40">&nbsp;
+  <img alt="PowerShell" title="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="40">&nbsp;
+  <img alt="Claude Code" title="Claude Code" src="https://cdn.simpleicons.org/claude/d97757" height="40">&nbsp;
+  <img alt="Ollama (IA local)" title="Ollama (IA local)" src="https://cdn.simpleicons.org/ollama/8b949e" height="40">&nbsp;
+  <img alt="ComfyUI" title="ComfyUI" src="./icones/comfyui.png" height="40">&nbsp;
+  <img alt="n8n" title="n8n" src="https://cdn.simpleicons.org/n8n/ea4b71" height="40">&nbsp;
+  <img alt="Proxmox" title="Proxmox" src="https://cdn.simpleicons.org/proxmox/e57000" height="40">&nbsp;
+  <img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40">
+</p>
+
+<details>
+<summary align="center"><b>Ver todas as ferramentas</b></summary>
 
 <h3 align="center">Linguagens</h3>
 <p align="center">
@@ -62,6 +78,8 @@ e mostro como se faz: homelab, IA local e automação.
   <img alt="Git" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40">&nbsp;
   <img alt="GitHub" title="GitHub" src="https://cdn.simpleicons.org/github/8b949e" height="40">
 </p>
+
+</details>
 
 ---
 
