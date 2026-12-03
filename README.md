@@ -76,7 +76,7 @@ da ideia ao vídeo pronto, com editor de linha do tempo, legendas animadas e tí
   <a href="https://github.com/KCUuLAB/kcu-studio"><img alt="O Editor do KCU Estúdio" src="https://raw.githubusercontent.com/KCUuLAB/kcu-studio/main/img/editor.webp" width="760"></a>
 </p>
 
-<p align="center"><a href="https://github.com/KCUuLAB/kcu-studio"><b>Ver o KCU Estúdio →</b></a></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCUuLAB/kcu-studio">Montra no GitHub</a></p>
 
 <h3 align="center">🚀 Os meus projetos</h3>
 
