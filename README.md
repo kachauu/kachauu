@@ -65,18 +65,30 @@ e mostro como se faz: homelab, IA local e automação.
 
 ---
 
+<h3 align="center">🎬 Em destaque: KCU Estúdio</h3>
+
+<p align="center">
+O meu projeto principal: um estúdio de vídeo com IA que corre no teu PC,<br/>
+da ideia ao vídeo pronto, com editor de linha do tempo, legendas animadas e títulos 3D.
+</p>
+
+<p align="center">
+  <a href="https://github.com/KCUuLAB/kcu-studio"><img alt="O Editor do KCU Estúdio" src="https://raw.githubusercontent.com/KCUuLAB/kcu-studio/main/img/editor.webp" width="760"></a>
+</p>
+
+<p align="center"><a href="https://github.com/KCUuLAB/kcu-studio"><b>Ver o KCU Estúdio →</b></a></p>
+
 <h3 align="center">🚀 Os meus projetos</h3>
 
 <p align="center">
-  <a href="https://github.com/KCUServices/kcu-estudio"><b>🎬 KCU Estúdio</b></a> ·
   <a href="https://github.com/KCUuLAB/kcu-window"><b>🪟 kcu-window</b></a> ·
-  <a href="https://github.com/KCUuLAB/kcu-stack"><b>🏠 kcu-stack</b></a><br/>
-  <a href="https://github.com/KCUuLAB/kcu-automaticos"><b>⚙️ kcu-automaticos</b></a> ·
+  <a href="https://github.com/KCUuLAB/kcu-stack"><b>🏠 kcu-stack</b></a> ·
+  <a href="https://github.com/KCUuLAB/kcu-automaticos"><b>⚙️ kcu-automaticos</b></a><br/>
   <a href="https://github.com/KCUuLAB/kcu-ia-local"><b>🧠 kcu-ia-local</b></a> ·
   <a href="https://github.com/KCUuLAB/kcu-automacoes"><b>🤖 kcu-automacoes</b></a>
 </p>
 
-<p align="center"><sub>Estão fixados mais abaixo. As ferramentas grátis vivem no <a href="https://github.com/KCUuLAB">KCU Lab</a>; os produtos na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+<p align="center"><sub>Estão fixados mais abaixo. O KCU Estúdio e as ferramentas grátis vivem no <a href="https://github.com/KCUuLAB">KCU Lab</a>; os produtos de segurança e organização na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
 
 <h3 align="center">O que mais escrevo</h3>
 <p align="center">
