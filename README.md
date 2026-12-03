@@ -11,19 +11,6 @@ e mostro como se faz: homelab, IA local e automação.
 
 ---
 
-<h3 align="center">🚀 Os meus projetos</h3>
-
-<p align="center">
-  <a href="https://github.com/KCUServices/kcu-estudio"><b>🎬 KCU Estúdio</b></a> ·
-  <a href="https://github.com/KCUuLAB/kcu-window"><b>🪟 kcu-window</b></a> ·
-  <a href="https://github.com/KCUuLAB/kcu-stack"><b>🏠 kcu-stack</b></a><br/>
-  <a href="https://github.com/KCUuLAB/kcu-automaticos"><b>⚙️ kcu-automaticos</b></a> ·
-  <a href="https://github.com/KCUuLAB/kcu-ia-local"><b>🧠 kcu-ia-local</b></a> ·
-  <a href="https://github.com/KCUuLAB/kcu-automacoes"><b>🤖 kcu-automacoes</b></a>
-</p>
-
-<p align="center"><sub>Estão fixados mais abaixo. As ferramentas grátis vivem no <a href="https://github.com/KCUuLAB">KCU Lab</a>; os produtos na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
-
 <h3 align="center">Linguagens</h3>
 <p align="center">
   <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40">&nbsp;
@@ -77,6 +64,19 @@ e mostro como se faz: homelab, IA local e automação.
 </p>
 
 ---
+
+<h3 align="center">🚀 Os meus projetos</h3>
+
+<p align="center">
+  <a href="https://github.com/KCUServices/kcu-estudio"><b>🎬 KCU Estúdio</b></a> ·
+  <a href="https://github.com/KCUuLAB/kcu-window"><b>🪟 kcu-window</b></a> ·
+  <a href="https://github.com/KCUuLAB/kcu-stack"><b>🏠 kcu-stack</b></a><br/>
+  <a href="https://github.com/KCUuLAB/kcu-automaticos"><b>⚙️ kcu-automaticos</b></a> ·
+  <a href="https://github.com/KCUuLAB/kcu-ia-local"><b>🧠 kcu-ia-local</b></a> ·
+  <a href="https://github.com/KCUuLAB/kcu-automacoes"><b>🤖 kcu-automacoes</b></a>
+</p>
+
+<p align="center"><sub>Estão fixados mais abaixo. As ferramentas grátis vivem no <a href="https://github.com/KCUuLAB">KCU Lab</a>; os produtos na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
 
 <h3 align="center">O que mais escrevo</h3>
 <p align="center">
