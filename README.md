@@ -110,6 +110,6 @@ da ideia ao vídeo pronto, com editor de linha do tempo, legendas animadas e tí
 
 <h3 align="center">O que mais escrevo</h3>
 <p align="center">
-  <img src="./linguagens.svg" alt="Python 59 %, JavaScript 20 %, HTML 10 %, CSS 7 %, Rust 2 %, PowerShell 2 %" width="420">
+  <img src="./linguagens.svg" alt="Python 46 %, JavaScript 41 %, HTML 6 %, CSS 5 %, Rust 1 %, PowerShell 1 %" width="420">
 </p>
 <p align="center"><sub>Medido em todo o código dos meus projetos, públicos e privados.</sub></p>
