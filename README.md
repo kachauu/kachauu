@@ -5,6 +5,10 @@ Beekeeper from Portugal and vibe coder: I build my own projects with AI and run 
 </p>
 
 <p align="center">
+  <a href="https://www.youtube.com/@KCUuLab"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white"></a> <a href="https://discord.gg/PB48nVT9Ze"><img alt="Discord" src="https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white"></a> <a href="https://www.instagram.com/kcuu.lab/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white"></a> <a href="https://github.com/KCUuLAB"><img alt="KCU Lab" src="https://img.shields.io/badge/GitHub-KCU_Lab-E2B04A?style=flat-square&labelColor=black&logo=github&logoColor=white"></a>
+</p>
+
+<p align="center">
   <a href="#"><img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=kachauu&label=visitas&color=ff7a3d&style=flat-square" /></a>
 </p>
 
