@@ -98,7 +98,7 @@ da ideia ao vídeo pronto, com editor de linha do tempo, legendas animadas e tí
   <a href="https://github.com/KCUuLAB/kcu-studio"><img alt="O Editor do KCU Estúdio" src="https://raw.githubusercontent.com/KCUuLAB/kcu-studio/main/img/editor.webp" width="760"></a>
 </p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCUuLAB/kcu-studio">Montra no GitHub</a></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCUuLAB/kcu-studio">Montra no GitHub</a> · <a href="https://github.com/KCU-Estudio">Organização</a></p>
 
 <h3 align="center">🚀 Os meus projetos</h3>
 
@@ -107,10 +107,12 @@ da ideia ao vídeo pronto, com editor de linha do tempo, legendas animadas e tí
   <a href="https://github.com/KCUuLAB/kcu-stack"><b>🏠 kcu-stack</b></a> ·
   <a href="https://github.com/KCUuLAB/kcu-automaticos"><b>⚙️ kcu-automaticos</b></a><br/>
   <a href="https://github.com/KCUuLAB/kcu-ia-local"><b>🧠 kcu-ia-local</b></a> ·
-  <a href="https://github.com/KCUuLAB/kcu-automacoes"><b>🤖 kcu-automacoes</b></a>
+  <a href="https://github.com/KCUuLAB/kcu-automacoes"><b>🤖 kcu-automacoes</b></a> ·
+  <a href="https://github.com/KCUuLAB/kcu-painel-pcs"><b>🖥️ kcu-painel-pcs</b></a> ·
+  <a href="https://github.com/KCUuLAB/kcu-agentes"><b>🧑‍🤝‍🧑 kcu-agentes</b></a>
 </p>
 
-<p align="center"><sub>Estão fixados mais abaixo. O KCU Estúdio e as ferramentas grátis vivem no <a href="https://github.com/KCUuLAB">KCU Lab</a>; os produtos de segurança e organização na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+<p align="center"><sub>Três organizações: o produto em <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>, as ferramentas grátis no <a href="https://github.com/KCUuLAB">KCU Lab</a> e os produtos de segurança e organização na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
 
 <h3 align="center">O que mais escrevo</h3>
 <p align="center">
