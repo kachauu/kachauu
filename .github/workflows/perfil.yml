@@ -1,0 +1,24 @@
+name: Profile drawings
+# Off for now: it only runs by hand (Actions > Run workflow). To make it daily, uncomment the two lines below.
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "17 5 * * *"
+permissions:
+  contents: write
+concurrency: profile-drawings
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+      - run: python scripts/abelha.py --test && python scripts/readme.py --test
+      - run: python scripts/abelha.py "$GITHUB_REPOSITORY_OWNER"
+      - run: python scripts/readme.py
+      - name: Commit only when something changed
+        run: |
+          git add assets README.md readme_i18n
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Daily update of the drawings"
+          git push
