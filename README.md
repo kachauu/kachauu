@@ -98,7 +98,7 @@ da ideia ao vídeo pronto, com editor de linha do tempo, legendas animadas e tí
   <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="O Editor do KCU Estúdio" src="https://raw.githubusercontent.com/KCU-Estudio/kcu-studio/main/img/editor.webp" width="760"></a>
 </p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Montra no GitHub</a> · <a href="https://github.com/KCU-Estudio">Organização</a></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Instalador (há um plano Grátis)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Guia no GitHub</a> · <a href="https://github.com/KCU-Estudio">Organização</a></p>
 
 <h3 align="center">🚀 Os meus projetos</h3>
 
