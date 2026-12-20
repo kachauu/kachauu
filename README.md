@@ -1,31 +1,49 @@
+<!-- Built by scripts/readme.py: edit data/textos.json, not this file. -->
 <h1 align="center"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/name-light-static.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/name-dark-static.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/name-light.webp"><img alt="Gabriel Guerreiro" src="./assets/name-dark.webp" width="960"></picture></h1>
 
 <p align="center"><b>Beekeeper by profession. Builder by passion. Powered by AI.</b></p>
 
-<p align="center">I'm a beekeeper from Portugal. I build apps with AI, automate my own work and run a homelab at home.<br/>I decide what gets built, test it on my own machines and use AI agents to write most of the code.</p>
+<p align="center">I'm Gabriel, a beekeeper and independent software creator from Portugal. I build apps with AI, automate my own work and run my own servers at home.<br/>I decide what gets built, direct the work and test every result on my own machines. AI agents write most of the code.</p>
 
 <p align="center">
-  <a href="https://gguerreiro232.com"><img alt="Website: gguerreiro232.com" src="https://img.shields.io/badge/Website-gguerreiro232.com-FF2D20?style=flat-square&labelColor=black&logo=safari&logoColor=white"></a> <a href="https://www.youtube.com/@KCUuLab"><img alt="YouTube: KCU Lab" src="https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white"></a> <a href="https://discord.gg/PB48nVT9Ze"><img alt="Discord: community" src="https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white"></a> <a href="https://www.instagram.com/kcuu.lab/"><img alt="Instagram: kcuu.lab" src="https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white"></a> <a href="https://github.com/KCUuLAB"><img alt="GitHub: KCU Lab" src="https://img.shields.io/badge/GitHub-KCU_Lab-E2B04A?style=flat-square&labelColor=black&logo=github&logoColor=white"></a>
-  <img alt="views" src="https://komarev.com/ghpvc/?username=kachauu&label=views&color=E2B04A&style=flat-square">
+  <a href="https://gguerreiro232.com"><img alt="gguerreiro232.com" src="./assets/buttons/site.svg" height="34"></a>
+  <a href="https://www.youtube.com/@KCUuLab"><img alt="YouTube" src="./assets/buttons/youtube.svg" height="34"></a>
+  <a href="https://discord.gg/PB48nVT9Ze"><img alt="Discord" src="./assets/buttons/discord.svg" height="34"></a>
+  <a href="https://www.instagram.com/kcuu.lab/"><img alt="Instagram" src="./assets/buttons/instagram.svg" height="34"></a>
+  <a href="https://www.linkedin.com/in/gguerreiro232/"><img alt="LinkedIn" src="./assets/buttons/linkedin.svg" height="34"></a>
 </p>
 
 <p align="center"><sub><b>English</b> · <a href="./readme_i18n/README.pt-PT.md">Português (Portugal)</a> · <a href="./readme_i18n/README.pt-BR.md">Português (Brasil)</a> · <a href="./readme_i18n/README.es.md">Español</a> · <a href="./readme_i18n/README.fr.md">Français</a> · <a href="./readme_i18n/README.de.md">Deutsch</a> · <a href="./readme_i18n/README.it.md">Italiano</a></sub></p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="KCU Estúdio. You record. The Studio edits." src="./assets/studio-en.webp" width="960"></a></p>
+<h2 align="center">Currently building</h2>
 
-<p align="center"><b>KCU Estúdio</b> is an AI video studio for Windows that runs on your own computer: timeline editor, animated captions, narration and ready-made video styles.<br/>The app is in Portuguese. There is a free plan with no key and no time limit.</p>
+<table align="center">
+  <tr><td width="50%" align="center" valign="top"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="KCU Estúdio" src="./assets/cards/studio.webp" width="400"></a><br/>AI video creation and editing for Windows.<br/><sub>● Active development</sub></td><td width="50%" align="center" valign="top"><a href="https://lab.gguerreiro232.com/"><img alt="KCU Lab" src="./assets/cards/lab.webp" width="400"></a><br/>Homelab, local AI and free tools.<br/><sub>● Free tools, public code</sub></td></tr>
+  <tr><td width="50%" align="center" valign="top"><a href="https://services.gguerreiro232.com/"><img alt="KCU Services" src="./assets/cards/services.webp" width="400"></a><br/>Guides and apps to protect your home and server.<br/><sub>● Available</sub></td><td width="50%" align="center" valign="top"><a href="https://github.com/KCUuLAB/kcu-agentes"><img alt="kcu-agentes" src="./assets/cards/agents.webp" width="400"></a><br/>How my team of AI agents is organised.<br/><sub>● Public guide</sub></td></tr>
+</table>
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/clips-static.webp"><img alt="The same recording: raw, and edited with two of the app's styles." src="./assets/clips.webp" width="760"></picture></p>
-<p align="center"><sub>The same recording: raw, and edited with two of the app's styles.</sub></p>
+<h2 align="center">KCU Estúdio</h2>
 
-<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="The KCU Estúdio editor, version 1.9.9" src="./assets/editor.webp" width="860"></a></p>
-<p align="center"><sub>The KCU Estúdio editor, version 1.9.9</sub></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="You record. The Studio edits." src="./assets/studio-en.webp" width="960"></a></p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Website</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Download</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guide</b></a></p>
+<p align="center"><b>KCU Estúdio</b> is an AI video studio that runs on your own Windows PC: timeline editor, animated captions, narration and ready-made video styles.<br/>The app is in Portuguese. There is a free plan with no key and no time limit.</p>
 
-<p align="center"><a href="https://homelab.gguerreiro232.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/homelab-en-static.webp"><img alt="My homelab" src="./assets/homelab-en.webp" width="960"></picture></a></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Website</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Download</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guide</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Community</b></a><br/><sub>Latest version: 1.9.9, 2026‑12‑20</sub></p>
 
-<p align="center">A small rack and a few computers at home. Each machine has one job, and what can run at home runs at home.</p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/clips-static.webp"><img alt="The same recording: raw, and edited with two of the app&#x27;s styles." src="./assets/clips.webp" width="600"></picture><br/><sub>The same recording: raw, and edited with two of the app's styles.</sub></p>
+
+<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="The real editor, as it looks in version 1.9.9" src="./assets/editor.webp" width="760"></a><br/><sub>The real editor, as it looks in version 1.9.9</sub></p>
+
+<h2 align="center">My homelab</h2>
+
+<p align="center"><a href="https://homelab.gguerreiro232.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/homelab-static.webp"><img alt="My homelab" src="./assets/homelab.webp" width="960"></picture></a></p>
+
+<p align="center">A small rack and a few computers at home. Each machine has one job, and whatever can run at home runs at home.</p>
+
+<p align="center"><a href="https://homelab.gguerreiro232.com/"><b>See the homelab website</b></a></p>
+
+<details>
+<summary align="center"><b>What each machine does</b></summary>
 
 <table align="center">
   <tr><td><b>Mini PC with Proxmox</b></td><td>the services that stay on: DNS, automations, monitoring</td></tr>
@@ -35,9 +53,10 @@
   <tr><td><b>Old laptop</b></td><td>only serves my public websites</td></tr>
 </table>
 
-<p align="center"><a href="https://homelab.gguerreiro232.com/"><b>See the homelab website</b></a></p>
+</details>
 
-<h2 align="center">Free tools I share</h2>
+<details>
+<summary align="center"><b>Free tools I share</b></summary>
 
 <table align="center">
   <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>what runs on each machine at home</td></tr>
@@ -49,87 +68,144 @@
   <tr><td><a href="https://github.com/KCUuLAB/kcu-painel-pcs"><b>kcu-painel-pcs</b></a></td><td>one panel for all the PCs</td></tr>
 </table>
 
-<p align="center"><sub>The product lives in <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>, the free tools in <a href="https://github.com/KCUuLAB">KCU Lab</a> and the security and organisation products in <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+</details>
+
+<h2 align="center">My AI team</h2>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/team-static.svg"><img alt="The mascots of my AI agents, with the coordinator in the middle" src="./assets/team.svg" width="960"></picture></p>
+
+<p align="center">I work with a team of specialised AI agents. They help me write and review code, make videos, look after the servers and take care of repetitive work. Nothing gets published without my approval.</p>
+
+<details>
+<summary align="center"><b>Meet the whole team (22)</b></summary>
+
+<p align="center"><b>Strategy</b></p>
+<table align="center"><tr><td align="center"><img alt="" src="./assets/agents/kcu.webp" width="72"><br/><sub>Coordinator</sub></td><td align="center"><img alt="" src="./assets/agents/chatgpt.webp" width="72"><br/><sub>Adviser</sub></td></tr></table>
+
+<p align="center"><b>Development</b></p>
+<table align="center"><tr><td align="center"><img alt="" src="./assets/agents/codigo.webp" width="72"><br/><sub>Code</sub></td><td align="center"><img alt="" src="./assets/agents/revisor.webp" width="72"><br/><sub>Reviewer</sub></td><td align="center"><img alt="" src="./assets/agents/qa.webp" width="72"><br/><sub>Testing</sub></td><td align="center"><img alt="" src="./assets/agents/produto.webp" width="72"><br/><sub>Product</sub></td><td align="center"><img alt="" src="./assets/agents/versoes.webp" width="72"><br/><sub>Releases</sub></td></tr></table>
+
+<p align="center"><b>KCU Estúdio</b></p>
+<table align="center"><tr><td align="center"><img alt="" src="./assets/agents/estudiokcu.webp" width="72"><br/><sub>Studio</sub></td><td align="center"><img alt="" src="./assets/agents/estudiocodigo.webp" width="72"><br/><sub>Studio code</sub></td><td align="center"><img alt="" src="./assets/agents/estudiorevisor.webp" width="72"><br/><sub>Studio reviewer</sub></td></tr></table>
+
+<p align="center"><b>Creative</b></p>
+<table align="center"><tr><td align="center"><img alt="" src="./assets/agents/video.webp" width="72"><br/><sub>Video</sub></td><td align="center"><img alt="" src="./assets/agents/imagem.webp" width="72"><br/><sub>Image</sub></td><td align="center"><img alt="" src="./assets/agents/copy.webp" width="72"><br/><sub>Copywriting</sub></td><td align="center"><img alt="" src="./assets/agents/sites.webp" width="72"><br/><sub>Websites</sub></td></tr></table>
+
+<p align="center"><b>Growth</b></p>
+<table align="center"><tr><td align="center"><img alt="" src="./assets/agents/youtube.webp" width="72"><br/><sub>YouTube</sub></td><td align="center"><img alt="" src="./assets/agents/canaldark.webp" width="72"><br/><sub>Dark channel</sub></td><td align="center"><img alt="" src="./assets/agents/marketing.webp" width="72"><br/><sub>Marketing</sub></td><td align="center"><img alt="" src="./assets/agents/metricas.webp" width="72"><br/><sub>Metrics</sub></td></tr></table>
+
+<p align="center"><b>Operations</b></p>
+<table align="center"><tr><td align="center"><img alt="" src="./assets/agents/automacoes.webp" width="72"><br/><sub>Automations</sub></td><td align="center"><img alt="" src="./assets/agents/comunidade.webp" width="72"><br/><sub>Community</sub></td><td align="center"><img alt="" src="./assets/agents/remoto.webp" width="72"><br/><sub>Remote media</sub></td><td align="center"><img alt="" src="./assets/agents/legislacao.webp" width="72"><br/><sub>Law and privacy</sub></td></tr></table>
+
+</details>
 
 <h2 align="center">What I use every day</h2>
+
 <p align="center">
-  <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40">&nbsp;
-  <img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40">&nbsp;
-  <img alt="Rust" title="Rust" src="https://cdn.simpleicons.org/rust/dea584" height="40">&nbsp;
-  <img alt="PowerShell" title="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="40">&nbsp;
-  <img alt="Claude Code" title="Claude Code" src="https://cdn.simpleicons.org/claude/d97757" height="40">&nbsp;
-  <img alt="Ollama (local AI)" title="Ollama (local AI)" src="https://cdn.simpleicons.org/ollama/8b949e" height="40">&nbsp;
-  <img alt="ComfyUI" title="ComfyUI" src="./icones/comfyui.png" height="40">&nbsp;
-  <img alt="n8n" title="n8n" src="https://cdn.simpleicons.org/n8n/ea4b71" height="40">&nbsp;
-  <img alt="Proxmox" title="Proxmox" src="https://cdn.simpleicons.org/proxmox/e57000" height="40">&nbsp;
-  <img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40">
+  <img alt="Python" title="Python" src="./assets/icons/python.svg" width="38" height="38">&nbsp;
+  <img alt="JavaScript" title="JavaScript" src="./assets/icons/javascript.svg" width="38" height="38">&nbsp;
+  <img alt="Rust" title="Rust" src="./assets/icons/rust.svg" width="38" height="38">&nbsp;
+  <img alt="Claude" title="Claude" src="./assets/icons/claude.svg" width="38" height="38">&nbsp;
+  <img alt="Hermes Agent" title="Hermes Agent" src="./icones/hermes.png" width="38" height="38">&nbsp;
+  <img alt="Ollama" title="Ollama" src="./assets/icons/ollama.svg" width="38" height="38">&nbsp;
+  <img alt="ComfyUI" title="ComfyUI" src="./icones/comfyui.png" width="38" height="38">&nbsp;
+  <img alt="Proxmox" title="Proxmox" src="./assets/icons/proxmox.svg" width="38" height="38">&nbsp;
+  <img alt="Docker" title="Docker" src="./assets/icons/docker.svg" width="38" height="38">&nbsp;
+  <img alt="n8n" title="n8n" src="./assets/icons/n8n.svg" width="38" height="38">&nbsp;
 </p>
 
 <details>
 <summary align="center"><b>See all the tools</b></summary>
 
-<h3 align="center">Languages</h3>
+<p align="center"><b>Languages</b></p>
 <p align="center">
-  <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40">&nbsp;
-  <img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40">&nbsp;
-  <img alt="Node.js" title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40">&nbsp;
-  <img alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40">&nbsp;
-  <img alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40">&nbsp;
-  <img alt="Rust" title="Rust" src="https://cdn.simpleicons.org/rust/dea584" height="40">&nbsp;
-  <img alt="PowerShell" title="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="40">&nbsp;
-  <img alt="Bash" title="Bash" src="https://cdn.simpleicons.org/gnubash/89e051" height="40">&nbsp;
-  <img alt="SQLite" title="SQLite" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="40">
+  <img alt="Python" title="Python" src="./assets/icons/python.svg" width="38" height="38">&nbsp;
+  <img alt="JavaScript" title="JavaScript" src="./assets/icons/javascript.svg" width="38" height="38">&nbsp;
+  <img alt="Node.js" title="Node.js" src="./assets/icons/nodejs.svg" width="38" height="38">&nbsp;
+  <img alt="HTML5" title="HTML5" src="./assets/icons/html5.svg" width="38" height="38">&nbsp;
+  <img alt="CSS3" title="CSS3" src="./assets/icons/css3.svg" width="38" height="38">&nbsp;
+  <img alt="Rust" title="Rust" src="./assets/icons/rust.svg" width="38" height="38">&nbsp;
+  <img alt="PowerShell" title="PowerShell" src="./assets/icons/powershell.svg" width="38" height="38">&nbsp;
+  <img alt="Bash" title="Bash" src="./assets/icons/bash.svg" width="38" height="38">&nbsp;
+  <img alt="SQLite" title="SQLite" src="./assets/icons/sqlite.svg" width="38" height="38">&nbsp;
 </p>
 
-<h3 align="center">AI and automation</h3>
+<p align="center"><b>AI</b></p>
 <p align="center">
-  <img alt="Claude Code" title="Claude Code" src="https://cdn.simpleicons.org/claude/d97757" height="40">&nbsp;
-  <img alt="ChatGPT" title="ChatGPT" src="./icones/chatgpt.png" height="40">&nbsp;
-  <img alt="Gemini" title="Gemini" src="https://cdn.simpleicons.org/googlegemini/8e75b2" height="40">&nbsp;
-  <img alt="DeepSeek" title="DeepSeek" src="https://cdn.simpleicons.org/deepseek/4d6bfe" height="40">&nbsp;
-  <img alt="Ollama (local AI)" title="Ollama (local AI)" src="https://cdn.simpleicons.org/ollama/8b949e" height="40">&nbsp;
-  <img alt="LM Studio" title="LM Studio" src="https://cdn.simpleicons.org/lmstudio/8b949e" height="40">&nbsp;
-  <img alt="ComfyUI" title="ComfyUI" src="./icones/comfyui.png" height="40">&nbsp;
-  <img alt="Hugging Face" title="Hugging Face" src="https://cdn.simpleicons.org/huggingface/ffd21e" height="40">&nbsp;
-  <img alt="NVIDIA" title="NVIDIA" src="https://cdn.simpleicons.org/nvidia/76b900" height="40">&nbsp;
-  <img alt="MiniMax" title="MiniMax" src="https://cdn.simpleicons.org/minimax/e73562" height="40">&nbsp;
-  <img alt="OpenCode" title="OpenCode" src="https://cdn.simpleicons.org/opencode/8b949e" height="40">&nbsp;
-  <img alt="Hermes (agent)" title="Hermes (agent)" src="./icones/hermes.png" height="40">&nbsp;
-  <img alt="n8n" title="n8n" src="https://cdn.simpleicons.org/n8n/ea4b71" height="40">&nbsp;
-  <img alt="GitHub Actions" title="GitHub Actions" src="https://cdn.simpleicons.org/githubactions/2088ff" height="40">&nbsp;
-  <img alt="Discord (bots)" title="Discord (bots)" src="https://cdn.simpleicons.org/discord/5865f2" height="40">&nbsp;
-  <img alt="FFmpeg" title="FFmpeg" src="https://cdn.simpleicons.org/ffmpeg/5cb85c" height="40">
+  <img alt="Claude" title="Claude" src="./assets/icons/claude.svg" width="38" height="38">&nbsp;
+  <img alt="ChatGPT" title="ChatGPT" src="./icones/chatgpt.png" width="38" height="38">&nbsp;
+  <img alt="Gemini" title="Gemini" src="./assets/icons/gemini.svg" width="38" height="38">&nbsp;
+  <img alt="Hermes Agent" title="Hermes Agent" src="./icones/hermes.png" width="38" height="38">&nbsp;
+  <img alt="Ollama" title="Ollama" src="./assets/icons/ollama.svg" width="38" height="38">&nbsp;
+  <img alt="LM Studio" title="LM Studio" src="./assets/icons/lmstudio.svg" width="38" height="38">&nbsp;
+  <img alt="ComfyUI" title="ComfyUI" src="./icones/comfyui.png" width="38" height="38">&nbsp;
+  <img alt="Hugging Face" title="Hugging Face" src="./assets/icons/huggingface.svg" width="38" height="38">&nbsp;
+  <img alt="DeepSeek" title="DeepSeek" src="./assets/icons/deepseek.svg" width="38" height="38">&nbsp;
+  <img alt="MiniMax" title="MiniMax" src="./assets/icons/minimax.svg" width="38" height="38">&nbsp;
+  <img alt="OpenCode" title="OpenCode" src="./assets/icons/opencode.svg" width="38" height="38">&nbsp;
+  <img alt="MCP" title="MCP" src="./assets/icons/mcp.svg" width="38" height="38">&nbsp;
+  <img alt="NVIDIA" title="NVIDIA" src="./assets/icons/nvidia.svg" width="38" height="38">&nbsp;
 </p>
 
-<h3 align="center">Infrastructure</h3>
+<p align="center"><b>Infrastructure</b></p>
 <p align="center">
-  <img alt="Proxmox" title="Proxmox" src="https://cdn.simpleicons.org/proxmox/e57000" height="40">&nbsp;
-  <img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40">&nbsp;
-  <img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40">&nbsp;
-  <img alt="Debian" title="Debian" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" height="40">&nbsp;
-  <img alt="Windows" title="Windows" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" height="40">&nbsp;
-  <img alt="macOS" title="macOS" src="https://cdn.simpleicons.org/apple/8b949e" height="40">&nbsp;
-  <img alt="Tailscale" title="Tailscale" src="https://cdn.simpleicons.org/tailscale/8b949e" height="40">&nbsp;
-  <img alt="Cloudflare" title="Cloudflare" src="https://cdn.simpleicons.org/cloudflare/f38020" height="40">&nbsp;
-  <img alt="Cloudflare Workers" title="Cloudflare Workers" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflareworkers/cloudflareworkers-original.svg" height="40">&nbsp;
-  <img alt="NGINX" title="NGINX" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" height="40">&nbsp;
-  <img alt="Pi-hole" title="Pi-hole" src="https://cdn.simpleicons.org/pihole/96060c" height="40">&nbsp;
-  <img alt="Syncthing" title="Syncthing" src="https://cdn.simpleicons.org/syncthing/0891d1" height="40">&nbsp;
-  <img alt="Uptime Kuma" title="Uptime Kuma" src="https://cdn.simpleicons.org/uptimekuma/5cdd8b" height="40">&nbsp;
-  <img alt="Git" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40">&nbsp;
-  <img alt="GitHub" title="GitHub" src="https://cdn.simpleicons.org/github/8b949e" height="40">
+  <img alt="Proxmox" title="Proxmox" src="./assets/icons/proxmox.svg" width="38" height="38">&nbsp;
+  <img alt="Docker" title="Docker" src="./assets/icons/docker.svg" width="38" height="38">&nbsp;
+  <img alt="Debian" title="Debian" src="./assets/icons/debian.svg" width="38" height="38">&nbsp;
+  <img alt="Linux" title="Linux" src="./assets/icons/linux.svg" width="38" height="38">&nbsp;
+  <img alt="Windows" title="Windows" src="./assets/icons/windows.svg" width="38" height="38">&nbsp;
+  <img alt="macOS" title="macOS" src="./assets/icons/macos.svg" width="38" height="38">&nbsp;
+  <img alt="Portainer" title="Portainer" src="./assets/icons/portainer.svg" width="38" height="38">&nbsp;
+  <img alt="Uptime Kuma" title="Uptime Kuma" src="./assets/icons/uptimekuma.svg" width="38" height="38">&nbsp;
+  <img alt="Syncthing" title="Syncthing" src="./assets/icons/syncthing.svg" width="38" height="38">&nbsp;
+  <img alt="Home Assistant" title="Home Assistant" src="./assets/icons/homeassistant.svg" width="38" height="38">&nbsp;
+</p>
+
+<p align="center"><b>Networking</b></p>
+<p align="center">
+  <img alt="Cloudflare" title="Cloudflare" src="./assets/icons/cloudflare.svg" width="38" height="38">&nbsp;
+  <img alt="Tailscale" title="Tailscale" src="./assets/icons/tailscale.svg" width="38" height="38">&nbsp;
+  <img alt="Pi-hole" title="Pi-hole" src="./assets/icons/pihole.svg" width="38" height="38">&nbsp;
+  <img alt="NGINX" title="NGINX" src="./assets/icons/nginx.svg" width="38" height="38">&nbsp;
+</p>
+
+<p align="center"><b>Development and automation</b></p>
+<p align="center">
+  <img alt="Git" title="Git" src="./assets/icons/git.svg" width="38" height="38">&nbsp;
+  <img alt="GitHub" title="GitHub" src="./assets/icons/github.svg" width="38" height="38">&nbsp;
+  <img alt="GitHub Actions" title="GitHub Actions" src="./assets/icons/actions.svg" width="38" height="38">&nbsp;
+  <img alt="n8n" title="n8n" src="./assets/icons/n8n.svg" width="38" height="38">&nbsp;
+  <img alt="Discord" title="Discord" src="./assets/icons/discord.svg" width="38" height="38">&nbsp;
+</p>
+
+<p align="center"><b>Video and 3D</b></p>
+<p align="center">
+  <img alt="FFmpeg" title="FFmpeg" src="./assets/icons/ffmpeg.svg" width="38" height="38">&nbsp;
+  <img alt="Blender" title="Blender" src="./assets/icons/blender.svg" width="38" height="38">&nbsp;
+  <img alt="Kdenlive" title="Kdenlive" src="./assets/icons/kdenlive.svg" width="38" height="38">&nbsp;
 </p>
 
 </details>
 
-<p align="center">
-  <img src="./assets/languages-en.svg" alt="What my projects are written in" width="420">
-</p>
-<p align="center"><sub>Measured across all my projects, public and private. Much of it is written by AI, under my direction.</sub></p>
+<h2 align="center">Latest releases</h2>
+
+<table align="center">
+  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.9"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.9 · instalador</td><td>2026‑12‑20</td></tr>
+  <tr><td><a href="https://github.com/KCUuLAB/kcu-painel-pcs/releases/tag/v0.1.0"><b>kcu-painel-pcs</b></a></td><td>v0.1.0</td><td>2026‑12‑13</td></tr>
+  <tr><td><a href="https://github.com/KCUuLAB/kcu-window/releases/tag/v0.3.0"><b>kcu-window</b></a></td><td>v0.3.0: pedidos para um painel de PCs</td><td>2026‑12‑09</td></tr>
+  <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes/releases/tag/ep01"><b>kcu-automacoes</b></a></td><td>ep01: conselho de IAs</td><td>2026‑12‑03</td></tr>
+</table>
+
+<h2 align="center">In numbers</h2>
+
+<p align="center"><img alt="179 contributions in a year · 22 active days · 10 public projects · 11 public releases" src="./assets/numbers-en.svg" width="600"></p>
+<p align="center"><sub>Languages are measured by file size in my public projects and in KCU Estúdio, without the ready-made packs. It counts code written by AI agents too.</sub></p>
 
 <h2 align="center">🐝 Beyond code</h2>
 
-<p align="center">When I'm not building software, I'm taking care of bees. Both teach the same thing: patience, consistency, and watching how small parts work together.</p>
+<p align="center">Before the servers, there were the hives. Beekeeping is my profession, and it shaped the way I build: be patient, show up every day, and watch how thousands of small parts work together.<br/>I'm also starting <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, to show how it's done.</p>
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/animations/bee-contributions-static.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/animations/bee-contributions-light.svg"><img alt="Every cell is a real day on GitHub. The bee collects pollen where I worked and takes it home." src="./assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Every cell is a real day on GitHub. The bee collects pollen where I worked and takes it home.</sub></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/animations/bee-contributions-light.svg"><img alt="Beyond code" src="./assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
+<p align="center"><sub>Each cell is a real day on GitHub: 179 contributions on 22 active days in the last year. The bee collects pollen where I worked and takes it home.</sub></p>
+
+<p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Made in Portugal</sub></p>

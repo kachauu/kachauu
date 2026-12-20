@@ -1,0 +1,41 @@
+{
+ "contribuicoes": 179,
+ "dias": 22,
+ "estudio": {
+  "data": "2026-12-20",
+  "versao": "1.9.9"
+ },
+ "projetos": 10,
+ "releases": [
+  {
+   "data": "2026-12-20",
+   "nome": "KCU Estúdio 1.9.9 · instalador",
+   "projeto": "kcu-studio",
+   "repo": "KCU-Estudio/kcu-studio",
+   "versao": "v1.9.9"
+  },
+  {
+   "data": "2026-12-13",
+   "nome": "v0.1.0",
+   "projeto": "kcu-painel-pcs",
+   "repo": "KCUuLAB/kcu-painel-pcs",
+   "versao": "v0.1.0"
+  },
+  {
+   "data": "2026-12-09",
+   "nome": "v0.3.0: pedidos para um painel de PCs",
+   "projeto": "kcu-window",
+   "repo": "KCUuLAB/kcu-window",
+   "versao": "v0.3.0"
+  },
+  {
+   "data": "2026-12-03",
+   "nome": "ep01: conselho de IAs",
+   "projeto": "kcu-automacoes",
+   "repo": "KCUuLAB/kcu-automacoes",
+   "versao": "ep01"
+  }
+ ],
+ "versoes": 11,
+ "videos": []
+}

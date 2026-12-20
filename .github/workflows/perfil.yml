@@ -1,24 +1,32 @@
-name: Profile drawings
-# Once a day, or by hand (Actions > Run workflow). To stop it: Actions > Profile drawings > Disable workflow.
+name: Profile update
+# Four times a day, or by hand (Actions > Run workflow). To stop it: Actions > Profile update > Disable workflow.
+# It commits only when the public data really changed. A push made by this job does not start other workflows, so it cannot loop.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "17 5,11,17,23 * * *"
 permissions:
   contents: write
-concurrency: profile-drawings
+concurrency: profile-update
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
-      - run: python scripts/abelha.py --test && python scripts/readme.py --test
-      - run: python scripts/abelha.py "$GITHUB_REPOSITORY_OWNER"
-      - run: python scripts/readme.py
+      - run: python scripts/abelha.py --test && python scripts/vivos.py --test
+      - name: Contributions (the last good drawing stays if GitHub fails)
+        run: python scripts/abelha.py "$GITHUB_REPOSITORY_OWNER" || python scripts/abelha.py "$GITHUB_REPOSITORY_OWNER" || echo "::warning::calendar not available, kept the last drawing"
+      - name: Releases, videos and totals
+        run: python scripts/vivos.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Build the seven READMEs (nothing is written if a check fails)
+        run: python scripts/readme.py
       - name: Commit only when something changed
         run: |
-          git add assets README.md readme_i18n
+          rm -rf scripts/__pycache__
+          git add assets data README.md readme_i18n
           git diff --cached --quiet && exit 0
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Daily update of the drawings"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Automatic update: contributions, releases and videos"
           git push

@@ -4,7 +4,7 @@ Writes bee-contributions-dark.svg, -light.svg and -static.svg. If GitHub fails o
 import datetime, math, os, re, sys, urllib.request
 
 R, PX, PY = 7.6, 14.2, 15.2          # raio do hexágono e distância entre colunas e linhas
-X0, Y0, W, H = 26, 40, 900, 196
+X0, Y0, W, H = 26, 40, 900, 170
 COLMEIA = (846, 92)
 VEL, PAUSA, MAX = 210, 0.42, 60       # px/s, s em cada flor; shortcut: 60 paragens por volta, subir MAX se a volta puder passar de 1 min
 TEMAS = {
@@ -108,7 +108,7 @@ def svg(dias, total, tema, mexe=True):
     for x, _, _, d in cs:
         if d[5:7] != mes and int(d[8:]) <= 7:
             mes = d[5:7]
-            o.append(f'<text x="{x - R:.0f}" y="24" font-size="11" fill="{T["f"]}">{datetime.date.fromisoformat(d):%b}</text>')
+            o.append(f'<text x="{x - R:.0f}" y="24" font-size="11" fill="{T["f"]}">{d[5:7]}</text>')
     for x, y, n, d in cs:
         i = indice.get(d)
         o.append(f'<polygon points="{hexa(x, y, R)}" fill="{T["v"][0]}" stroke="{T["b"]}" stroke-width=".7"/>')
@@ -121,7 +121,6 @@ def svg(dias, total, tema, mexe=True):
     for a in range(30, 390, 60):
         o.append(f'<polygon{" class=\"mel\"" if mexe else ""} points="{hexa(hx + 31 * math.cos(math.radians(a)), hy + 31 * math.sin(math.radians(a)), 16.5)}" fill="#E2B04A" stroke="#9A6516" stroke-width="1.4"/>')
     o.append(f'<polygon points="{hexa(hx, hy, 17)}" fill="{T["c"]}" stroke="#E2B04A" stroke-width="1.8"/>')
-    o.append(f'<text x="{X0 - R:.0f}" y="{H - 12}" font-size="12" fill="{T["t"]}"><tspan font-weight="600">{total} contributions</tspan> in the last year, on {len(ativas)} active days</text>')
     risca = T["pre"]
     ab = (f'<g transform="scale(1.35)"><g class="paira"><g class="vira"><g class="asa"><ellipse cx="-2" cy="-9" rx="4" ry="6.5" fill="{T["asa"]}" opacity=".55" transform="rotate(-22 -2 -9)"/><ellipse cx="3" cy="-9" rx="3.6" ry="6" fill="{T["asa"]}" opacity=".75" transform="rotate(14 3 -9)"/></g>'
           f'<path d="M-10 0l-4 1.2 4 1.4z" fill="{risca}"/><ellipse rx="10" ry="6.4" fill="#E2B04A" stroke="{risca}" stroke-width="1"/><path d="M-5.6 -5.2q-2 5.2 0 10.4M-1 -6.3q-2 6.3 0 12.6M3.6 -5.9q-2 5.9 0 11.8" stroke="{risca}" stroke-width="2.1" fill="none"/>'
@@ -156,6 +155,10 @@ def teste():
         ler("<html>login</html>"); raise AssertionError
     except ValueError:
         pass
+    for ini, n in ((datetime.date(2027, 12, 26), 371), (datetime.date(2028, 2, 27), 366), (datetime.date(2026, 12, 27), 365)):   # ano bissexto e passagem de ano
+        ds = [((ini + datetime.timedelta(days=i)).isoformat(), 1) for i in range(n)]
+        cs = celulas(ds)
+        assert len({c[:2] for c in cs}) == n and max(c[0] for c in cs) < COLMEIA[0] - 45, "dias sobrepostos ou em cima da colmeia"
     print("ok")
 
 

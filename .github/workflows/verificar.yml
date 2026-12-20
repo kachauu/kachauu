@@ -1,0 +1,23 @@
+name: Profile check
+# On every change: rules, translations, images and generated files. Every Monday: also the links.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 6 * * 1"
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+      - run: python scripts/abelha.py --test && python scripts/vivos.py --test && python scripts/readme.py --test
+      - name: The published files match their sources
+        run: python scripts/readme.py && git diff --exit-code -- README.md readme_i18n assets
+      - name: Links
+        if: github.event_name != 'push'
+        run: python scripts/readme.py --links

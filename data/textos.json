@@ -1,0 +1,863 @@
+{
+ "en": {
+  "n": "English",
+  "lema": "Beekeeper by profession. Builder by passion. Powered by AI.",
+  "est": "You record. The Studio edits.",
+  "clips": "The same recording: raw, and edited with two of the app's styles.",
+  "fer": "Free tools I share",
+  "ferd": [
+   "what runs on each machine at home",
+   "how I organise my AI agents",
+   "AI that runs on your own PC",
+   "ready-to-use automations",
+   "scheduled jobs that look after the PCs",
+   "Windows apps in your browser or phone",
+   "one panel for all the PCs"
+  ],
+  "dia": "What I use every day",
+  "todas": "See all the tools",
+  "sobre": "I'm Gabriel, a beekeeper and independent software creator from Portugal. I build apps with AI, automate my own work and run my own servers at home.<br/>I decide what gets built, direct the work and test every result on my own machines. AI agents write most of the code.",
+  "agora": "Currently building",
+  "c_estudio": "AI video creation and editing for Windows.",
+  "c_lab": "Homelab, local AI and free tools.",
+  "c_services": "Guides and apps to protect your home and server.",
+  "c_agents": "How my team of AI agents is organised.",
+  "e_produto": "Active development",
+  "e_aberto": "Free tools, public code",
+  "e_loja": "Available",
+  "e_guia": "Public guide",
+  "estd": "<b>KCU Estúdio</b> is an AI video studio that runs on your own Windows PC: timeline editor, animated captions, narration and ready-made video styles.<br/>The app is in Portuguese. There is a free plan with no key and no time limit.",
+  "editor": "The real editor, as it looks in version 1.9.9",
+  "links": [
+   "Website",
+   "Download",
+   "Guide",
+   "Community"
+  ],
+  "versao": "Latest version: {v}, {d}",
+  "labt": "My homelab",
+  "labd": "A small rack and a few computers at home. Each machine has one job, and whatever can run at home runs at home.",
+  "maq": [
+   [
+    "Mini PC with Proxmox",
+    "the services that stay on: DNS, automations, monitoring"
+   ],
+   [
+    "Gaming PC",
+    "image, video and 3D with AI, and games"
+   ],
+   [
+    "Work PC",
+    "AI agents, the video studio and my apps"
+   ],
+   [
+    "Mac mini",
+    "text AI, always on"
+   ],
+   [
+    "Old laptop",
+    "only serves my public websites"
+   ]
+  ],
+  "ver": "See the homelab website",
+  "ia": "My AI team",
+  "iad": "I work with a team of specialised AI agents. They help me write and review code, make videos, look after the servers and take care of repetitive work. Nothing gets published without my approval.",
+  "iaa": "The mascots of my AI agents, with the coordinator in the middle",
+  "iat": "Meet the whole team ({n})",
+  "cat": [
+   "Strategy",
+   "Development",
+   "KCU Estúdio",
+   "Creative",
+   "Growth",
+   "Operations"
+  ],
+  "papeis": {
+   "kcu": "Coordinator",
+   "chatgpt": "Adviser",
+   "codigo": "Code",
+   "revisor": "Reviewer",
+   "qa": "Testing",
+   "produto": "Product",
+   "versoes": "Releases",
+   "estudiokcu": "Studio",
+   "estudiocodigo": "Studio code",
+   "estudiorevisor": "Studio reviewer",
+   "video": "Video",
+   "imagem": "Image",
+   "copy": "Copywriting",
+   "sites": "Websites",
+   "youtube": "YouTube",
+   "canaldark": "Dark channel",
+   "marketing": "Marketing",
+   "metricas": "Metrics",
+   "automacoes": "Automations",
+   "comunidade": "Community",
+   "remoto": "Remote media",
+   "legislacao": "Law and privacy"
+  },
+  "pilha": [
+   "Languages",
+   "AI",
+   "Infrastructure",
+   "Networking",
+   "Development and automation",
+   "Video and 3D"
+  ],
+  "vid": "Latest videos",
+  "vidt": "View all videos",
+  "rel": "Latest releases",
+  "num": "In numbers",
+  "stats": [
+   "contributions in a year",
+   "active days",
+   "public projects",
+   "public releases"
+  ],
+  "ling": "What my projects are written in",
+  "med": "Languages are measured by file size in my public projects and in KCU Estúdio, without the ready-made packs. It counts code written by AI agents too.",
+  "fora": "Beyond code",
+  "forad": "Before the servers, there were the hives. Beekeeping is my profession, and it shaped the way I build: be patient, show up every day, and watch how thousands of small parts work together.<br/>I'm also starting <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, to show how it's done.",
+  "cel": "Each cell is a real day on GitHub: {c} contributions on {d} active days in the last year. The bee collects pollen where I worked and takes it home.",
+  "fim": "Made in Portugal",
+  "maqt": "What each machine does"
+ },
+ "pt-PT": {
+  "n": "Português (Portugal)",
+  "lema": "Apicultor de profissão. Criador por paixão. Com a ajuda da IA.",
+  "est": "Tu gravas. O Estúdio edita.",
+  "clips": "A mesma gravação: em bruto e editada com dois dos estilos da app.",
+  "fer": "Ferramentas grátis que partilho",
+  "ferd": [
+   "o que corre em cada máquina cá de casa",
+   "como organizo os meus agentes de IA",
+   "IA que corre no teu PC",
+   "automações prontas a usar",
+   "tarefas marcadas que cuidam dos PCs",
+   "apps do Windows no browser ou no telemóvel",
+   "um painel para todos os PCs"
+  ],
+  "dia": "Uso todos os dias",
+  "todas": "Ver todas as ferramentas",
+  "sobre": "Sou o Gabriel, apicultor e criador independente de software em Portugal. Faço aplicações com IA, automatizo o meu trabalho e tenho os meus próprios servidores em casa.<br/>Decido o que se constrói, acompanho o trabalho e testo cada resultado nas minhas máquinas. A maior parte do código é escrita por agentes de IA.",
+  "agora": "Em desenvolvimento",
+  "c_estudio": "Criação e edição de vídeo com IA, para Windows.",
+  "c_lab": "Homelab, IA local e ferramentas grátis.",
+  "c_services": "Guias e apps para proteger a casa e o servidor.",
+  "c_agents": "Como está organizada a minha equipa de agentes de IA.",
+  "e_produto": "Em desenvolvimento ativo",
+  "e_aberto": "Ferramentas grátis, código à vista",
+  "e_loja": "Disponível",
+  "e_guia": "Guia público",
+  "estd": "O <b>KCU Estúdio</b> é um estúdio de vídeo com IA que corre no teu PC com Windows: editor com linha do tempo, legendas animadas, narração e estilos de vídeo prontos.<br/>Há um plano Grátis, sem key e sem prazo.",
+  "editor": "O Editor verdadeiro, como está na versão 1.9.9",
+  "links": [
+   "Página",
+   "Descarregar",
+   "Guia",
+   "Comunidade"
+  ],
+  "versao": "Versão mais recente: {v}, {d}",
+  "labt": "O meu homelab",
+  "labd": "Um rack pequeno e alguns computadores em casa. Cada máquina tem uma função, e o que pode correr em casa corre em casa.",
+  "maq": [
+   [
+    "Mini PC com Proxmox",
+    "os serviços sempre ligados: DNS, automações, vigias"
+   ],
+   [
+    "PC de jogos",
+    "imagem, vídeo e 3D com IA, e jogos"
+   ],
+   [
+    "PC de trabalho",
+    "agentes de IA, o estúdio de vídeo e as minhas apps"
+   ],
+   [
+    "Mac mini",
+    "IA de texto, sempre ligado"
+   ],
+   [
+    "Portátil antigo",
+    "só serve os meus sites públicos"
+   ]
+  ],
+  "ver": "Ver o site do homelab",
+  "ia": "A minha equipa de IA",
+  "iad": "Trabalho com uma equipa de agentes de IA especializados. Ajudam-me a escrever e a rever código, a fazer vídeos, a tratar dos servidores e das tarefas repetitivas. Nada é publicado sem a minha aprovação.",
+  "iaa": "As mascotes dos meus agentes de IA, com o coordenador ao centro",
+  "iat": "Conhece a equipa toda ({n})",
+  "cat": [
+   "Estratégia",
+   "Desenvolvimento",
+   "KCU Estúdio",
+   "Criação",
+   "Crescimento",
+   "Operações"
+  ],
+  "papeis": {
+   "kcu": "Coordenador",
+   "chatgpt": "Conselheiro",
+   "codigo": "Código",
+   "revisor": "Revisor",
+   "qa": "Testes",
+   "produto": "Produto",
+   "versoes": "Versões",
+   "estudiokcu": "Estúdio",
+   "estudiocodigo": "Código do Estúdio",
+   "estudiorevisor": "Revisor do Estúdio",
+   "video": "Vídeo",
+   "imagem": "Imagem",
+   "copy": "Textos",
+   "sites": "Sites",
+   "youtube": "YouTube",
+   "canaldark": "Canal Dark",
+   "marketing": "Marketing",
+   "metricas": "Métricas",
+   "automacoes": "Automações",
+   "comunidade": "Comunidade",
+   "remoto": "Media remota",
+   "legislacao": "Leis e privacidade"
+  },
+  "pilha": [
+   "Linguagens",
+   "IA",
+   "Infraestrutura",
+   "Rede",
+   "Desenvolvimento e automação",
+   "Vídeo e 3D"
+  ],
+  "vid": "Últimos vídeos",
+  "vidt": "Ver todos os vídeos",
+  "rel": "Últimas versões",
+  "num": "Em números",
+  "stats": [
+   "contribuições num ano",
+   "dias ativos",
+   "projetos públicos",
+   "versões publicadas"
+  ],
+  "ling": "Em que estão escritos os meus projetos",
+  "med": "As linguagens são medidas pelo tamanho dos ficheiros nos meus projetos públicos e no KCU Estúdio, sem os packs prontos. Conta também o código escrito pelos agentes de IA.",
+  "fora": "Fora do código",
+  "forad": "Antes dos servidores vieram as colmeias. A apicultura é a minha profissão e marcou a forma como construo: ter paciência, aparecer todos os dias e reparar em como milhares de peças pequenas trabalham juntas.<br/>Estou também a começar o <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, para mostrar como se faz.",
+  "cel": "Cada célula é um dia verdadeiro no GitHub: {c} contribuições em {d} dias ativos no último ano. A abelha recolhe pólen onde trabalhei e leva-o para casa.",
+  "fim": "Feito em Portugal",
+  "maqt": "O que faz cada máquina"
+ },
+ "pt-BR": {
+  "n": "Português (Brasil)",
+  "lema": "Apicultor de profissão. Criador por paixão. Com a ajuda da IA.",
+  "est": "Você grava. O Estúdio edita.",
+  "clips": "A mesma gravação: original e editada com dois dos estilos do aplicativo.",
+  "fer": "Ferramentas grátis que compartilho",
+  "ferd": [
+   "o que roda em cada máquina aqui de casa",
+   "como organizo meus agentes de IA",
+   "IA que roda no seu PC",
+   "automações prontas para usar",
+   "tarefas agendadas que cuidam dos PCs",
+   "aplicativos do Windows no navegador ou no celular",
+   "um painel para todos os PCs"
+  ],
+  "dia": "Uso todos os dias",
+  "todas": "Ver todas as ferramentas",
+  "sobre": "Sou o Gabriel, apicultor e criador independente de software em Portugal. Crio aplicativos com IA, automatizo meu trabalho e mantenho meus próprios servidores em casa.<br/>Eu decido o que será construído, acompanho o trabalho e testo cada resultado nas minhas máquinas. A maior parte do código é escrita por agentes de IA.",
+  "agora": "Em desenvolvimento",
+  "c_estudio": "Criação e edição de vídeo com IA, para Windows.",
+  "c_lab": "Homelab, IA local e ferramentas grátis.",
+  "c_services": "Guias e aplicativos para proteger a casa e o servidor.",
+  "c_agents": "Como está organizada minha equipe de agentes de IA.",
+  "e_produto": "Em desenvolvimento ativo",
+  "e_aberto": "Ferramentas grátis, código aberto à consulta",
+  "e_loja": "Disponível",
+  "e_guia": "Guia público",
+  "estd": "O <b>KCU Estúdio</b> é um estúdio de vídeo com IA que roda no seu PC com Windows: editor com linha do tempo, legendas animadas, narração e estilos de vídeo prontos.<br/>O aplicativo está em português de Portugal. Há um plano grátis, sem chave e sem prazo.",
+  "editor": "O Editor real, como está na versão 1.9.9",
+  "links": [
+   "Site",
+   "Baixar",
+   "Guia",
+   "Comunidade"
+  ],
+  "versao": "Versão mais recente: {v}, {d}",
+  "labt": "Meu homelab",
+  "labd": "Um rack pequeno e alguns computadores em casa. Cada máquina tem uma função, e o que pode rodar em casa roda em casa.",
+  "maq": [
+   [
+    "Mini PC com Proxmox",
+    "os serviços sempre ligados: DNS, automações, monitoramento"
+   ],
+   [
+    "PC gamer",
+    "imagem, vídeo e 3D com IA, e jogos"
+   ],
+   [
+    "PC de trabalho",
+    "agentes de IA, o estúdio de vídeo e meus aplicativos"
+   ],
+   [
+    "Mac mini",
+    "IA de texto, sempre ligado"
+   ],
+   [
+    "Notebook antigo",
+    "só hospeda meus sites públicos"
+   ]
+  ],
+  "ver": "Ver o site do homelab",
+  "ia": "Minha equipe de IA",
+  "iad": "Trabalho com uma equipe de agentes de IA especializados. Eles me ajudam a escrever e revisar código, fazer vídeos, cuidar dos servidores e das tarefas repetitivas. Nada é publicado sem a minha aprovação.",
+  "iaa": "Os mascotes dos meus agentes de IA, com o coordenador no centro",
+  "iat": "Conheça a equipe toda ({n})",
+  "cat": [
+   "Estratégia",
+   "Desenvolvimento",
+   "KCU Estúdio",
+   "Criação",
+   "Crescimento",
+   "Operações"
+  ],
+  "papeis": {
+   "kcu": "Coordenador",
+   "chatgpt": "Conselheiro",
+   "codigo": "Código",
+   "revisor": "Revisor",
+   "qa": "Testes",
+   "produto": "Produto",
+   "versoes": "Versões",
+   "estudiokcu": "Estúdio",
+   "estudiocodigo": "Código do Estúdio",
+   "estudiorevisor": "Revisor do Estúdio",
+   "video": "Vídeo",
+   "imagem": "Imagem",
+   "copy": "Textos",
+   "sites": "Sites",
+   "youtube": "YouTube",
+   "canaldark": "Canal Dark",
+   "marketing": "Marketing",
+   "metricas": "Métricas",
+   "automacoes": "Automações",
+   "comunidade": "Comunidade",
+   "remoto": "Mídia remota",
+   "legislacao": "Leis e privacidade"
+  },
+  "pilha": [
+   "Linguagens",
+   "IA",
+   "Infraestrutura",
+   "Rede",
+   "Desenvolvimento e automação",
+   "Vídeo e 3D"
+  ],
+  "vid": "Últimos vídeos",
+  "vidt": "Ver todos os vídeos",
+  "rel": "Últimas versões",
+  "num": "Em números",
+  "stats": [
+   "contribuições em um ano",
+   "dias ativos",
+   "projetos públicos",
+   "versões publicadas"
+  ],
+  "ling": "Em que meus projetos são escritos",
+  "med": "As linguagens são medidas pelo tamanho dos arquivos nos meus projetos públicos e no KCU Estúdio, sem os pacotes prontos. Conta também o código escrito pelos agentes de IA.",
+  "fora": "Além do código",
+  "forad": "Antes dos servidores vieram as colmeias. A apicultura é minha profissão e marcou meu jeito de construir: ter paciência, aparecer todos os dias e observar como milhares de peças pequenas trabalham juntas.<br/>Também estou começando o <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, para mostrar como se faz.",
+  "cel": "Cada célula é um dia real no GitHub: {c} contribuições em {d} dias ativos no último ano. A abelha coleta pólen onde trabalhei e leva para casa.",
+  "fim": "Feito em Portugal",
+  "maqt": "O que faz cada máquina"
+ },
+ "es": {
+  "n": "Español",
+  "lema": "Apicultor de profesión. Creador por pasión. Con la ayuda de la IA.",
+  "est": "Tú grabas. El Estudio edita.",
+  "clips": "La misma grabación: en bruto y editada con dos de los estilos de la aplicación.",
+  "fer": "Herramientas gratuitas que comparto",
+  "ferd": [
+   "qué funciona en cada máquina de casa",
+   "cómo organizo mis agentes de IA",
+   "IA que funciona en tu propio PC",
+   "automatizaciones listas para usar",
+   "tareas programadas que cuidan de los PC",
+   "aplicaciones de Windows en el navegador o el móvil",
+   "un panel para todos los PC"
+  ],
+  "dia": "Lo que uso cada día",
+  "todas": "Ver todas las herramientas",
+  "sobre": "Soy Gabriel, apicultor y creador independiente de software en Portugal. Creo aplicaciones con IA, automatizo mi trabajo y mantengo mis propios servidores en casa.<br/>Yo decido qué se construye, dirijo el trabajo y pruebo cada resultado en mis máquinas. La mayor parte del código la escriben agentes de IA.",
+  "agora": "En desarrollo",
+  "c_estudio": "Creación y edición de vídeo con IA para Windows.",
+  "c_lab": "Homelab, IA local y herramientas gratuitas.",
+  "c_services": "Guías y aplicaciones para proteger la casa y el servidor.",
+  "c_agents": "Cómo está organizado mi equipo de agentes de IA.",
+  "e_produto": "Desarrollo activo",
+  "e_aberto": "Herramientas gratuitas, código a la vista",
+  "e_loja": "Disponible",
+  "e_guia": "Guía pública",
+  "estd": "<b>KCU Estúdio</b> es un estudio de vídeo con IA que funciona en tu propio PC con Windows: editor con línea de tiempo, subtítulos animados, narración y estilos de vídeo listos para usar.<br/>La aplicación está en portugués. Hay un plan gratuito, sin clave y sin límite de tiempo.",
+  "editor": "El editor real, tal como es en la versión 1.9.9",
+  "links": [
+   "Página",
+   "Descargar",
+   "Guía",
+   "Comunidad"
+  ],
+  "versao": "Última versión: {v}, {d}",
+  "labt": "Mi homelab",
+  "labd": "Un rack pequeño y algunos ordenadores en casa. Cada máquina tiene una función, y lo que puede funcionar en casa funciona en casa.",
+  "maq": [
+   [
+    "Mini PC con Proxmox",
+    "los servicios siempre encendidos: DNS, automatizaciones, supervisión"
+   ],
+   [
+    "PC de juegos",
+    "imagen, vídeo y 3D con IA, y juegos"
+   ],
+   [
+    "PC de trabajo",
+    "agentes de IA, el estudio de vídeo y mis aplicaciones"
+   ],
+   [
+    "Mac mini",
+    "IA de texto, siempre encendido"
+   ],
+   [
+    "Portátil antiguo",
+    "solo aloja mis sitios web públicos"
+   ]
+  ],
+  "ver": "Ver el sitio del homelab",
+  "ia": "Mi equipo de IA",
+  "iad": "Trabajo con un equipo de agentes de IA especializados. Me ayudan a escribir y revisar código, hacer vídeos, cuidar de los servidores y ocuparse de las tareas repetitivas. Nada se publica sin mi aprobación.",
+  "iaa": "Las mascotas de mis agentes de IA, con el coordinador en el centro",
+  "iat": "Conoce a todo el equipo ({n})",
+  "cat": [
+   "Estrategia",
+   "Desarrollo",
+   "KCU Estúdio",
+   "Creación",
+   "Crecimiento",
+   "Operaciones"
+  ],
+  "papeis": {
+   "kcu": "Coordinador",
+   "chatgpt": "Consejero",
+   "codigo": "Código",
+   "revisor": "Revisor",
+   "qa": "Pruebas",
+   "produto": "Producto",
+   "versoes": "Versiones",
+   "estudiokcu": "Estudio",
+   "estudiocodigo": "Código del Estudio",
+   "estudiorevisor": "Revisor del Estudio",
+   "video": "Vídeo",
+   "imagem": "Imagen",
+   "copy": "Textos",
+   "sites": "Sitios web",
+   "youtube": "YouTube",
+   "canaldark": "Canal Dark",
+   "marketing": "Marketing",
+   "metricas": "Métricas",
+   "automacoes": "Automatizaciones",
+   "comunidade": "Comunidad",
+   "remoto": "Medios remotos",
+   "legislacao": "Leyes y privacidad"
+  },
+  "pilha": [
+   "Lenguajes",
+   "IA",
+   "Infraestructura",
+   "Red",
+   "Desarrollo y automatización",
+   "Vídeo y 3D"
+  ],
+  "vid": "Últimos vídeos",
+  "vidt": "Ver todos los vídeos",
+  "rel": "Últimas versiones",
+  "num": "En cifras",
+  "stats": [
+   "contribuciones en un año",
+   "días activos",
+   "proyectos públicos",
+   "versiones publicadas"
+  ],
+  "ling": "En qué están escritos mis proyectos",
+  "med": "Los lenguajes se miden por el tamaño de los archivos en mis proyectos públicos y en KCU Estúdio, sin los paquetes ya hechos. También cuenta el código escrito por los agentes de IA.",
+  "fora": "Más allá del código",
+  "forad": "Antes de los servidores llegaron las colmenas. La apicultura es mi profesión y marcó mi forma de construir: tener paciencia, estar ahí cada día y observar cómo miles de piezas pequeñas trabajan juntas.<br/>También estoy empezando <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, para mostrar cómo se hace.",
+  "cel": "Cada celda es un día real en GitHub: {c} contribuciones en {d} días activos en el último año. La abeja recoge polen donde trabajé y lo lleva a casa.",
+  "fim": "Hecho en Portugal",
+  "maqt": "Qué hace cada máquina"
+ },
+ "fr": {
+  "n": "Français",
+  "lema": "Apiculteur de métier. Créateur par passion. Avec l'aide de l'IA.",
+  "est": "Vous filmez. Le Studio monte.",
+  "clips": "Le même enregistrement : brut, puis monté avec deux des styles de l'application.",
+  "fer": "Outils gratuits que je partage",
+  "ferd": [
+   "ce qui tourne sur chaque machine à la maison",
+   "comment j'organise mes agents IA",
+   "une IA qui tourne sur votre PC",
+   "des automatisations prêtes à l'emploi",
+   "des tâches planifiées qui s'occupent des PC",
+   "des applications Windows dans le navigateur ou sur le téléphone",
+   "un tableau de bord pour tous les PC"
+  ],
+  "dia": "Ce que j'utilise chaque jour",
+  "todas": "Voir tous les outils",
+  "sobre": "Je suis Gabriel, apiculteur et créateur indépendant de logiciels au Portugal. Je crée des applications avec l'IA, j'automatise mon travail et j'héberge mes propres serveurs à la maison.<br/>Je décide de ce qui est construit, je dirige le travail et je teste chaque résultat sur mes machines. Des agents IA écrivent la plus grande partie du code.",
+  "agora": "En cours de développement",
+  "c_estudio": "Création et montage vidéo avec l'IA, pour Windows.",
+  "c_lab": "Homelab, IA locale et outils gratuits.",
+  "c_services": "Guides et applications pour protéger la maison et le serveur.",
+  "c_agents": "Comment mon équipe d'agents IA est organisée.",
+  "e_produto": "En développement actif",
+  "e_aberto": "Outils gratuits, code consultable",
+  "e_loja": "Disponible",
+  "e_guia": "Guide public",
+  "estd": "<b>KCU Estúdio</b> est un studio vidéo avec IA qui fonctionne sur votre propre PC Windows : éditeur avec timeline, sous-titres animés, narration et styles vidéo prêts à l'emploi.<br/>L'application est en portugais. Il existe une offre gratuite, sans clé et sans limite de durée.",
+  "editor": "Le véritable éditeur, tel qu'il est dans la version 1.9.9",
+  "links": [
+   "Site",
+   "Télécharger",
+   "Guide",
+   "Communauté"
+  ],
+  "versao": "Dernière version : {v}, {d}",
+  "labt": "Mon homelab",
+  "labd": "Un petit rack et quelques ordinateurs à la maison. Chaque machine a un rôle, et ce qui peut tourner à la maison tourne à la maison.",
+  "maq": [
+   [
+    "Mini PC avec Proxmox",
+    "les services toujours allumés : DNS, automatisations, surveillance"
+   ],
+   [
+    "PC de jeu",
+    "image, vidéo et 3D avec l'IA, et les jeux"
+   ],
+   [
+    "PC de travail",
+    "agents IA, le studio vidéo et mes applications"
+   ],
+   [
+    "Mac mini",
+    "IA de texte, toujours allumé"
+   ],
+   [
+    "Ancien portable",
+    "héberge uniquement mes sites publics"
+   ]
+  ],
+  "ver": "Voir le site du homelab",
+  "ia": "Mon équipe IA",
+  "iad": "Je travaille avec une équipe d'agents IA spécialisés. Ils m'aident à écrire et à relire le code, à faire des vidéos, à m'occuper des serveurs et des tâches répétitives. Rien n'est publié sans mon accord.",
+  "iaa": "Les mascottes de mes agents IA, avec le coordinateur au centre",
+  "iat": "Découvrir toute l'équipe ({n})",
+  "cat": [
+   "Stratégie",
+   "Développement",
+   "KCU Estúdio",
+   "Création",
+   "Croissance",
+   "Opérations"
+  ],
+  "papeis": {
+   "kcu": "Coordinateur",
+   "chatgpt": "Conseiller",
+   "codigo": "Code",
+   "revisor": "Relecteur",
+   "qa": "Tests",
+   "produto": "Produit",
+   "versoes": "Versions",
+   "estudiokcu": "Studio",
+   "estudiocodigo": "Code du Studio",
+   "estudiorevisor": "Relecteur du Studio",
+   "video": "Vidéo",
+   "imagem": "Image",
+   "copy": "Textes",
+   "sites": "Sites web",
+   "youtube": "YouTube",
+   "canaldark": "Chaîne Dark",
+   "marketing": "Marketing",
+   "metricas": "Statistiques",
+   "automacoes": "Automatisations",
+   "comunidade": "Communauté",
+   "remoto": "Médias à distance",
+   "legislacao": "Droit et vie privée"
+  },
+  "pilha": [
+   "Langages",
+   "IA",
+   "Infrastructure",
+   "Réseau",
+   "Développement et automatisation",
+   "Vidéo et 3D"
+  ],
+  "vid": "Dernières vidéos",
+  "vidt": "Voir toutes les vidéos",
+  "rel": "Dernières versions",
+  "num": "En chiffres",
+  "stats": [
+   "contributions en un an",
+   "jours actifs",
+   "projets publics",
+   "versions publiées"
+  ],
+  "ling": "Les langages de mes projets",
+  "med": "Les langages sont mesurés selon la taille des fichiers de mes projets publics et de KCU Estúdio, sans les packs prêts à l'emploi. Le code écrit par les agents IA est aussi compté.",
+  "fora": "Au-delà du code",
+  "forad": "Avant les serveurs, il y a eu les ruches. L'apiculture est mon métier et elle a façonné ma manière de construire : être patient, être là chaque jour et observer comment des milliers de petites pièces travaillent ensemble.<br/>Je lance aussi <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, pour montrer comment on fait.",
+  "cel": "Chaque cellule est un vrai jour sur GitHub : {c} contributions sur {d} jours actifs au cours de la dernière année. L'abeille récolte le pollen là où j'ai travaillé et le rapporte à la ruche.",
+  "fim": "Fait au Portugal",
+  "maqt": "Le rôle de chaque machine"
+ },
+ "de": {
+  "n": "Deutsch",
+  "lema": "Imker von Beruf. Entwickler aus Leidenschaft. Mit Hilfe von KI.",
+  "est": "Du nimmst auf. Das Studio schneidet.",
+  "clips": "Dieselbe Aufnahme: unbearbeitet und mit zwei Stilen der App geschnitten.",
+  "fer": "Kostenlose Werkzeuge, die ich teile",
+  "ferd": [
+   "was auf jedem Rechner zu Hause läuft",
+   "wie ich meine KI-Agenten organisiere",
+   "KI, die auf deinem eigenen PC läuft",
+   "fertige Automatisierungen",
+   "geplante Aufgaben, die sich um die PCs kümmern",
+   "Windows-Apps im Browser oder auf dem Handy",
+   "eine Übersicht für alle PCs"
+  ],
+  "dia": "Was ich jeden Tag nutze",
+  "todas": "Alle Werkzeuge ansehen",
+  "sobre": "Ich bin Gabriel, Imker und unabhängiger Softwareentwickler aus Portugal. Ich baue Apps mit KI, automatisiere meine Arbeit und betreibe meine eigenen Server zu Hause.<br/>Ich entscheide, was gebaut wird, leite die Arbeit und teste jedes Ergebnis auf meinen eigenen Rechnern. Den größten Teil des Codes schreiben KI-Agenten.",
+  "agora": "Woran ich gerade arbeite",
+  "c_estudio": "Videos erstellen und schneiden mit KI, für Windows.",
+  "c_lab": "Homelab, lokale KI und kostenlose Werkzeuge.",
+  "c_services": "Anleitungen und Apps zum Schutz von Zuhause und Server.",
+  "c_agents": "Wie mein Team aus KI-Agenten organisiert ist.",
+  "e_produto": "Aktive Entwicklung",
+  "e_aberto": "Kostenlose Werkzeuge, einsehbarer Code",
+  "e_loja": "Verfügbar",
+  "e_guia": "Öffentliche Anleitung",
+  "estd": "<b>KCU Estúdio</b> ist ein KI-Videostudio, das auf deinem eigenen Windows-PC läuft: Editor mit Zeitleiste, animierte Untertitel, Sprecherstimme und fertige Videostile.<br/>Die App ist auf Portugiesisch. Es gibt einen kostenlosen Plan, ohne Schlüssel und ohne Zeitlimit.",
+  "editor": "Der echte Editor, wie er in Version 1.9.9 aussieht",
+  "links": [
+   "Website",
+   "Herunterladen",
+   "Anleitung",
+   "Community"
+  ],
+  "versao": "Neueste Version: {v}, {d}",
+  "labt": "Mein Homelab",
+  "labd": "Ein kleines Rack und ein paar Computer zu Hause. Jeder Rechner hat eine Aufgabe, und was zu Hause laufen kann, läuft zu Hause.",
+  "maq": [
+   [
+    "Mini-PC mit Proxmox",
+    "die Dienste, die immer laufen: DNS, Automatisierungen, Überwachung"
+   ],
+   [
+    "Gaming-PC",
+    "Bild, Video und 3D mit KI, und Spiele"
+   ],
+   [
+    "Arbeits-PC",
+    "KI-Agenten, das Videostudio und meine Apps"
+   ],
+   [
+    "Mac mini",
+    "Text-KI, immer eingeschaltet"
+   ],
+   [
+    "Alter Laptop",
+    "stellt nur meine öffentlichen Websites bereit"
+   ]
+  ],
+  "ver": "Zur Homelab-Website",
+  "ia": "Mein KI-Team",
+  "iad": "Ich arbeite mit einem Team spezialisierter KI-Agenten. Sie helfen mir, Code zu schreiben und zu prüfen, Videos zu machen, die Server zu betreuen und Routineaufgaben zu erledigen. Nichts wird ohne meine Freigabe veröffentlicht.",
+  "iaa": "Die Maskottchen meiner KI-Agenten, in der Mitte der Koordinator",
+  "iat": "Das ganze Team kennenlernen ({n})",
+  "cat": [
+   "Strategie",
+   "Entwicklung",
+   "KCU Estúdio",
+   "Kreation",
+   "Wachstum",
+   "Betrieb"
+  ],
+  "papeis": {
+   "kcu": "Koordinator",
+   "chatgpt": "Berater",
+   "codigo": "Code",
+   "revisor": "Prüfer",
+   "qa": "Tests",
+   "produto": "Produkt",
+   "versoes": "Versionen",
+   "estudiokcu": "Studio",
+   "estudiocodigo": "Studio-Code",
+   "estudiorevisor": "Studio-Prüfer",
+   "video": "Video",
+   "imagem": "Bild",
+   "copy": "Texte",
+   "sites": "Websites",
+   "youtube": "YouTube",
+   "canaldark": "Dark-Kanal",
+   "marketing": "Marketing",
+   "metricas": "Kennzahlen",
+   "automacoes": "Automatisierungen",
+   "comunidade": "Community",
+   "remoto": "Medien aus der Ferne",
+   "legislacao": "Recht und Datenschutz"
+  },
+  "pilha": [
+   "Sprachen",
+   "KI",
+   "Infrastruktur",
+   "Netzwerk",
+   "Entwicklung und Automatisierung",
+   "Video und 3D"
+  ],
+  "vid": "Neueste Videos",
+  "vidt": "Alle Videos ansehen",
+  "rel": "Neueste Versionen",
+  "num": "In Zahlen",
+  "stats": [
+   "Beiträge im Jahr",
+   "aktive Tage",
+   "öffentliche Projekte",
+   "Veröffentlichungen"
+  ],
+  "ling": "Womit meine Projekte geschrieben sind",
+  "med": "Die Sprachen werden nach Dateigröße in meinen öffentlichen Projekten und in KCU Estúdio gemessen, ohne die fertigen Pakete. Von KI-Agenten geschriebener Code zählt mit.",
+  "fora": "Jenseits des Codes",
+  "forad": "Vor den Servern kamen die Bienenstöcke. Die Imkerei ist mein Beruf und hat geprägt, wie ich baue: geduldig sein, jeden Tag da sein und beobachten, wie Tausende kleiner Teile zusammenarbeiten.<br/>Ich starte außerdem <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, um zu zeigen, wie es geht.",
+  "cel": "Jede Zelle ist ein echter Tag auf GitHub: {c} Beiträge an {d} aktiven Tagen im letzten Jahr. Die Biene sammelt Pollen, wo ich gearbeitet habe, und bringt ihn nach Hause.",
+  "fim": "Gemacht in Portugal",
+  "maqt": "Was jeder Rechner macht"
+ },
+ "it": {
+  "n": "Italiano",
+  "lema": "Apicoltore di professione. Creatore per passione. Con l'aiuto dell'IA.",
+  "est": "Tu registri. Lo Studio monta.",
+  "clips": "La stessa registrazione: grezza e montata con due degli stili dell'app.",
+  "fer": "Strumenti gratuiti che condivido",
+  "ferd": [
+   "cosa gira su ogni macchina in casa",
+   "come organizzo i miei agenti IA",
+   "IA che gira sul tuo PC",
+   "automazioni pronte all'uso",
+   "attività pianificate che si prendono cura dei PC",
+   "app Windows nel browser o sul telefono",
+   "un pannello per tutti i PC"
+  ],
+  "dia": "Cosa uso ogni giorno",
+  "todas": "Vedi tutti gli strumenti",
+  "sobre": "Sono Gabriel, apicoltore e creatore indipendente di software in Portogallo. Creo app con l'IA, automatizzo il mio lavoro e gestisco i miei server in casa.<br/>Decido io cosa costruire, dirigo il lavoro e provo ogni risultato sulle mie macchine. La maggior parte del codice la scrivono agenti IA.",
+  "agora": "In sviluppo",
+  "c_estudio": "Creazione e montaggio video con l'IA, per Windows.",
+  "c_lab": "Homelab, IA locale e strumenti gratuiti.",
+  "c_services": "Guide e app per proteggere la casa e il server.",
+  "c_agents": "Com'è organizzata la mia squadra di agenti IA.",
+  "e_produto": "Sviluppo attivo",
+  "e_aberto": "Strumenti gratuiti, codice consultabile",
+  "e_loja": "Disponibile",
+  "e_guia": "Guida pubblica",
+  "estd": "<b>KCU Estúdio</b> è uno studio video con IA che funziona sul tuo PC Windows: editor con timeline, sottotitoli animati, narrazione e stili video pronti all'uso.<br/>L'app è in portoghese. C'è un piano gratuito, senza chiave e senza limiti di tempo.",
+  "editor": "Il vero editor, com'è nella versione 1.9.9",
+  "links": [
+   "Sito",
+   "Scarica",
+   "Guida",
+   "Comunità"
+  ],
+  "versao": "Ultima versione: {v}, {d}",
+  "labt": "Il mio homelab",
+  "labd": "Un piccolo rack e alcuni computer in casa. Ogni macchina ha un compito, e ciò che può girare in casa gira in casa.",
+  "maq": [
+   [
+    "Mini PC con Proxmox",
+    "i servizi sempre accesi: DNS, automazioni, monitoraggio"
+   ],
+   [
+    "PC da gioco",
+    "immagini, video e 3D con l'IA, e giochi"
+   ],
+   [
+    "PC da lavoro",
+    "agenti IA, lo studio video e le mie app"
+   ],
+   [
+    "Mac mini",
+    "IA testuale, sempre acceso"
+   ],
+   [
+    "Vecchio portatile",
+    "ospita solo i miei siti pubblici"
+   ]
+  ],
+  "ver": "Vedi il sito dell'homelab",
+  "ia": "La mia squadra IA",
+  "iad": "Lavoro con una squadra di agenti IA specializzati. Mi aiutano a scrivere e rivedere il codice, a fare video, a occuparmi dei server e dei compiti ripetitivi. Nulla viene pubblicato senza la mia approvazione.",
+  "iaa": "Le mascotte dei miei agenti IA, con il coordinatore al centro",
+  "iat": "Conosci tutta la squadra ({n})",
+  "cat": [
+   "Strategia",
+   "Sviluppo",
+   "KCU Estúdio",
+   "Creazione",
+   "Crescita",
+   "Operazioni"
+  ],
+  "papeis": {
+   "kcu": "Coordinatore",
+   "chatgpt": "Consigliere",
+   "codigo": "Codice",
+   "revisor": "Revisore",
+   "qa": "Test",
+   "produto": "Prodotto",
+   "versoes": "Versioni",
+   "estudiokcu": "Studio",
+   "estudiocodigo": "Codice dello Studio",
+   "estudiorevisor": "Revisore dello Studio",
+   "video": "Video",
+   "imagem": "Immagini",
+   "copy": "Testi",
+   "sites": "Siti web",
+   "youtube": "YouTube",
+   "canaldark": "Canale Dark",
+   "marketing": "Marketing",
+   "metricas": "Metriche",
+   "automacoes": "Automazioni",
+   "comunidade": "Comunità",
+   "remoto": "Media da remoto",
+   "legislacao": "Leggi e privacy"
+  },
+  "pilha": [
+   "Linguaggi",
+   "IA",
+   "Infrastruttura",
+   "Rete",
+   "Sviluppo e automazione",
+   "Video e 3D"
+  ],
+  "vid": "Ultimi video",
+  "vidt": "Vedi tutti i video",
+  "rel": "Ultime versioni",
+  "num": "In numeri",
+  "stats": [
+   "contributi in un anno",
+   "giorni attivi",
+   "progetti pubblici",
+   "versioni pubblicate"
+  ],
+  "ling": "In cosa sono scritti i miei progetti",
+  "med": "I linguaggi sono misurati in base alla dimensione dei file nei miei progetti pubblici e in KCU Estúdio, senza i pacchetti già pronti. Conta anche il codice scritto dagli agenti IA.",
+  "fora": "Oltre il codice",
+  "forad": "Prima dei server sono arrivati gli alveari. L'apicoltura è la mia professione e ha segnato il mio modo di costruire: avere pazienza, esserci ogni giorno e osservare come migliaia di piccole parti lavorano insieme.<br/>Sto anche iniziando <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, per mostrare come si fa.",
+  "cel": "Ogni cella è un giorno reale su GitHub: {c} contributi in {d} giorni attivi nell'ultimo anno. L'ape raccoglie il polline dove ho lavorato e lo porta a casa.",
+  "fim": "Fatto in Portogallo",
+  "maqt": "Cosa fa ogni macchina"
+ }
+}
