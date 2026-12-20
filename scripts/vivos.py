@@ -1,7 +1,7 @@
 """Fetches what changes by itself: releases, public videos and totals. Writes data/vivo.json.
 Each source is independent: when one fails, its last good data stays. Public data only, standard library only.
 Usage: python scripts/vivos.py   (--test checks the rules without the network)"""
-import json, os, re, sys, urllib.request
+import json, os, re, sys, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
@@ -53,8 +53,19 @@ def ler_videos(xml, quantos=3):
     return [x for x in v if re.fullmatch(r"[\w-]{11}", x["id"])][:quantos]
 
 
-def videos():
-    return {"videos": ler_videos(pedir(f"https://www.youtube.com/feeds/videos.xml?channel_id={CANAL}"))}
+def juntar_videos(novos, antigos, sem_envios):
+    """Uma lista vazia só substitui vídeos que já lá estavam se o YouTube confirmar que o canal não tem envios públicos."""
+    if not novos and antigos and not sem_envios: raise ValueError("empty feed, not confirmed")
+    return {"videos": novos}
+
+
+def videos(antigos=()):
+    novos = ler_videos(pedir(f"https://www.youtube.com/feeds/videos.xml?channel_id={CANAL}"))
+    sem_envios = False
+    if not novos and antigos:
+        try: sem_envios = "<entry>" not in pedir(f"https://www.youtube.com/feeds/videos.xml?playlist_id=UU{CANAL[2:]}")
+        except urllib.error.HTTPError as e: sem_envios = e.code == 404
+    return juntar_videos(novos, antigos, sem_envios)
 
 
 def main():
@@ -62,7 +73,7 @@ def main():
     except FileNotFoundError: dados = {}
     antes, maus = json.dumps(dados, sort_keys=True), 0
     for f in (github, calendario, videos):
-        try: dados.update(f())
+        try: dados.update(f(dados.get("videos")) if f is videos else f())
         except Exception as e: maus += 1; print(f"::warning::{f.__name__}: {type(e).__name__}, kept the last good data")
     if json.dumps(dados, sort_keys=True) != antes:
         os.makedirs(os.path.dirname(FICHEIRO), exist_ok=True)
@@ -77,6 +88,10 @@ def teste():
     x = '<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015">%s</feed>'
     assert ler_videos(x % "") == []
     assert ler_videos(x % '<entry><yt:videoId>abcdefghijk</yt:videoId><title>Olá &lt;b&gt;</title><published>2026-01-02T03:04:05Z</published></entry><entry><yt:videoId>"x</yt:videoId></entry>') == [{"id": "abcdefghijk", "titulo": "Olá b", "data": "2026-01-02"}]
+    v = [{"id": "abcdefghijk"}]
+    assert juntar_videos([], [], False) == {"videos": []} and juntar_videos([], v, True) == {"videos": []} and juntar_videos(v, [], False) == {"videos": v}
+    try: juntar_videos([], v, False); raise AssertionError("lost the videos")
+    except ValueError: pass
     print("ok")
 
 
