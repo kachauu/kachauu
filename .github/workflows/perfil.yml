@@ -1,9 +1,9 @@
 name: Profile drawings
-# Off for now: it only runs by hand (Actions > Run workflow). To make it daily, uncomment the two lines below.
+# Once a day, or by hand (Actions > Run workflow). To stop it: Actions > Profile drawings > Disable workflow.
 on:
   workflow_dispatch:
-  # schedule:
-  #   - cron: "17 5 * * *"
+  schedule:
+    - cron: "17 5 * * *"
 permissions:
   contents: write
 concurrency: profile-drawings
