@@ -3,7 +3,7 @@
 
 <p align="center"><b>Apicoltore di professione. Creatore per passione. Con l'aiuto dell'IA.</b></p>
 
-<p align="center">Sono Gabriel, apicoltore e creatore indipendente di software in Portogallo. Creo app con l'IA, automatizzo il mio lavoro e gestisco i miei server in casa.<br/>Decido io cosa costruire, dirigo il lavoro e provo ogni risultato sulle mie macchine. La maggior parte del codice la scrivono agenti IA.</p>
+<p align="center">Sono Gabriel, apicoltore e creatore indipendente di software in Portogallo. Creo app con l'IA, automatizzo il mio lavoro e gestisco i miei server in casa.<br/>Decido io cosa costruire, dirigo il lavoro e testo ogni risultato sulle mie macchine. La maggior parte del codice la scrivono agenti IA.</p>
 
 <p align="center">
   <a href="https://gguerreiro232.com"><img alt="gguerreiro232.com" src="../assets/buttons/site.svg" height="34"></a>
@@ -203,7 +203,7 @@
 
 <h2 align="center">🐝 Oltre il codice</h2>
 
-<p align="center">Prima dei server sono arrivati gli alveari. L'apicoltura è la mia professione e ha segnato il mio modo di costruire: avere pazienza, esserci ogni giorno e osservare come migliaia di piccole parti lavorano insieme.<br/>Sto anche iniziando <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, per mostrare come si fa.</p>
+<p align="center">Prima dei server sono arrivati gli alveari. L'apicoltura è la mia professione e ha segnato il mio modo di costruire: avere pazienza, esserci ogni giorno e osservare come migliaia di piccole parti lavorano insieme.<br/>Sto anche avviando <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, per mostrare come si fa.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Oltre il codice" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
 <p align="center"><sub>Ogni cella è un giorno reale su GitHub: 179 contributi in 22 giorni attivi nell'ultimo anno. L'ape raccoglie il polline dove ho lavorato e lo porta a casa.</sub></p>

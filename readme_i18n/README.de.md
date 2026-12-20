@@ -95,7 +95,7 @@
 <table align="center"><tr><td align="center"><img alt="" src="../assets/agents/youtube.webp" width="72"><br/><sub>YouTube</sub></td><td align="center"><img alt="" src="../assets/agents/canaldark.webp" width="72"><br/><sub>Dark-Kanal</sub></td><td align="center"><img alt="" src="../assets/agents/marketing.webp" width="72"><br/><sub>Marketing</sub></td><td align="center"><img alt="" src="../assets/agents/metricas.webp" width="72"><br/><sub>Kennzahlen</sub></td></tr></table>
 
 <p align="center"><b>Betrieb</b></p>
-<table align="center"><tr><td align="center"><img alt="" src="../assets/agents/automacoes.webp" width="72"><br/><sub>Automatisierungen</sub></td><td align="center"><img alt="" src="../assets/agents/comunidade.webp" width="72"><br/><sub>Community</sub></td><td align="center"><img alt="" src="../assets/agents/remoto.webp" width="72"><br/><sub>Medien aus der Ferne</sub></td><td align="center"><img alt="" src="../assets/agents/legislacao.webp" width="72"><br/><sub>Recht und Datenschutz</sub></td></tr></table>
+<table align="center"><tr><td align="center"><img alt="" src="../assets/agents/automacoes.webp" width="72"><br/><sub>Automatisierungen</sub></td><td align="center"><img alt="" src="../assets/agents/comunidade.webp" width="72"><br/><sub>Community</sub></td><td align="center"><img alt="" src="../assets/agents/remoto.webp" width="72"><br/><sub>Remote-Medien</sub></td><td align="center"><img alt="" src="../assets/agents/legislacao.webp" width="72"><br/><sub>Recht und Datenschutz</sub></td></tr></table>
 
 </details>
 
@@ -198,7 +198,7 @@
 
 <h2 align="center">In Zahlen</h2>
 
-<p align="center"><img alt="179 Beiträge im Jahr · 22 aktive Tage · 10 öffentliche Projekte · 11 Veröffentlichungen" src="../assets/numbers-de.svg" width="600"></p>
+<p align="center"><img alt="179 Beiträge in einem Jahr · 22 aktive Tage · 10 öffentliche Projekte · 11 Veröffentlichungen" src="../assets/numbers-de.svg" width="600"></p>
 <p align="center"><sub>Die Sprachen werden nach Dateigröße in meinen öffentlichen Projekten und in KCU Estúdio gemessen, ohne die fertigen Pakete. Von KI-Agenten geschriebener Code zählt mit.</sub></p>
 
 <h2 align="center">🐝 Jenseits des Codes</h2>

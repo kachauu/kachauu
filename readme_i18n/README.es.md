@@ -28,11 +28,11 @@
 
 <p align="center"><b>KCU Estúdio</b> es un estudio de vídeo con IA que funciona en tu propio PC con Windows: editor con línea de tiempo, subtítulos animados, narración y estilos de vídeo listos para usar.<br/>La aplicación está en portugués. Hay un plan gratuito, sin clave y sin límite de tiempo.</p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Página</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descargar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guía</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidad</b></a><br/><sub>Última versión: 1.9.9, 2026‑12‑20</sub></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Web</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descargar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guía</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidad</b></a><br/><sub>Última versión: 1.9.9, 2026‑12‑20</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="La misma grabación: en bruto y editada con dos de los estilos de la aplicación." src="../assets/clips.webp" width="600"></picture><br/><sub>La misma grabación: en bruto y editada con dos de los estilos de la aplicación.</sub></p>
 
-<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="El editor real, tal como es en la versión 1.9.9" src="../assets/editor.webp" width="760"></a><br/><sub>El editor real, tal como es en la versión 1.9.9</sub></p>
+<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="El editor real, tal como se ve en la versión 1.9.9" src="../assets/editor.webp" width="760"></a><br/><sub>El editor real, tal como se ve en la versión 1.9.9</sub></p>
 
 <h2 align="center">Mi homelab</h2>
 
@@ -74,7 +74,7 @@
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/team-static.svg"><img alt="Las mascotas de mis agentes de IA, con el coordinador en el centro" src="../assets/team.svg" width="960"></picture></p>
 
-<p align="center">Trabajo con un equipo de agentes de IA especializados. Me ayudan a escribir y revisar código, hacer vídeos, cuidar de los servidores y ocuparse de las tareas repetitivas. Nada se publica sin mi aprobación.</p>
+<p align="center">Trabajo con un equipo de agentes de IA especializados. Me ayudan a escribir y revisar código, hacer vídeos, cuidar de los servidores y ocuparme de las tareas repetitivas. Nada se publica sin mi aprobación.</p>
 
 <details>
 <summary align="center"><b>Conoce a todo el equipo (22)</b></summary>

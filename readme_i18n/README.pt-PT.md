@@ -28,7 +28,7 @@
 
 <p align="center">O <b>KCU Estúdio</b> é um estúdio de vídeo com IA que corre no teu PC com Windows: editor com linha do tempo, legendas animadas, narração e estilos de vídeo prontos.<br/>Há um plano Grátis, sem key e sem prazo.</p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Página</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descarregar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guia</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidade</b></a><br/><sub>Versão mais recente: 1.9.9, 2026‑12‑20</sub></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Site</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descarregar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guia</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidade</b></a><br/><sub>Versão mais recente: 1.9.9, 2026‑12‑20</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="A mesma gravação: em bruto e editada com dois dos estilos da app." src="../assets/clips.webp" width="600"></picture><br/><sub>A mesma gravação: em bruto e editada com dois dos estilos da app.</sub></p>
 
@@ -46,7 +46,7 @@
 <summary align="center"><b>O que faz cada máquina</b></summary>
 
 <table align="center">
-  <tr><td><b>Mini PC com Proxmox</b></td><td>os serviços sempre ligados: DNS, automações, vigias</td></tr>
+  <tr><td><b>Mini PC com Proxmox</b></td><td>os serviços sempre ligados: DNS, automações, monitorização</td></tr>
   <tr><td><b>PC de jogos</b></td><td>imagem, vídeo e 3D com IA, e jogos</td></tr>
   <tr><td><b>PC de trabalho</b></td><td>agentes de IA, o estúdio de vídeo e as minhas apps</td></tr>
   <tr><td><b>Mac mini</b></td><td>IA de texto, sempre ligado</td></tr>

@@ -152,7 +152,7 @@
   "estd": "O <b>KCU Estúdio</b> é um estúdio de vídeo com IA que corre no teu PC com Windows: editor com linha do tempo, legendas animadas, narração e estilos de vídeo prontos.<br/>Há um plano Grátis, sem key e sem prazo.",
   "editor": "O Editor verdadeiro, como está na versão 1.9.9",
   "links": [
-   "Página",
+   "Site",
    "Descarregar",
    "Guia",
    "Comunidade"
@@ -163,7 +163,7 @@
   "maq": [
    [
     "Mini PC com Proxmox",
-    "os serviços sempre ligados: DNS, automações, vigias"
+    "os serviços sempre ligados: DNS, automações, monitorização"
    ],
    [
     "PC de jogos",
@@ -269,7 +269,7 @@
   "c_services": "Guias e aplicativos para proteger a casa e o servidor.",
   "c_agents": "Como está organizada minha equipe de agentes de IA.",
   "e_produto": "Em desenvolvimento ativo",
-  "e_aberto": "Ferramentas grátis, código aberto à consulta",
+  "e_aberto": "Ferramentas grátis, código disponível para consulta",
   "e_loja": "Disponível",
   "e_guia": "Guia público",
   "estd": "O <b>KCU Estúdio</b> é um estúdio de vídeo com IA que roda no seu PC com Windows: editor com linha do tempo, legendas animadas, narração e estilos de vídeo prontos.<br/>O aplicativo está em português de Portugal. Há um plano grátis, sem chave e sem prazo.",
@@ -360,7 +360,7 @@
    "projetos públicos",
    "versões publicadas"
   ],
-  "ling": "Em que meus projetos são escritos",
+  "ling": "Em que linguagens meus projetos são escritos",
   "med": "As linguagens são medidas pelo tamanho dos arquivos nos meus projetos públicos e no KCU Estúdio, sem os pacotes prontos. Conta também o código escrito pelos agentes de IA.",
   "fora": "Além do código",
   "forad": "Antes dos servidores vieram as colmeias. A apicultura é minha profissão e marcou meu jeito de construir: ter paciência, aparecer todos os dias e observar como milhares de peças pequenas trabalham juntas.<br/>Também estou começando o <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, para mostrar como se faz.",
@@ -396,9 +396,9 @@
   "e_loja": "Disponible",
   "e_guia": "Guía pública",
   "estd": "<b>KCU Estúdio</b> es un estudio de vídeo con IA que funciona en tu propio PC con Windows: editor con línea de tiempo, subtítulos animados, narración y estilos de vídeo listos para usar.<br/>La aplicación está en portugués. Hay un plan gratuito, sin clave y sin límite de tiempo.",
-  "editor": "El editor real, tal como es en la versión 1.9.9",
+  "editor": "El editor real, tal como se ve en la versión 1.9.9",
   "links": [
-   "Página",
+   "Web",
    "Descargar",
    "Guía",
    "Comunidad"
@@ -430,7 +430,7 @@
   ],
   "ver": "Ver el sitio del homelab",
   "ia": "Mi equipo de IA",
-  "iad": "Trabajo con un equipo de agentes de IA especializados. Me ayudan a escribir y revisar código, hacer vídeos, cuidar de los servidores y ocuparse de las tareas repetitivas. Nada se publica sin mi aprobación.",
+  "iad": "Trabajo con un equipo de agentes de IA especializados. Me ayudan a escribir y revisar código, hacer vídeos, cuidar de los servidores y ocuparme de las tareas repetitivas. Nada se publica sin mi aprobación.",
   "iaa": "Las mascotas de mis agentes de IA, con el coordinador en el centro",
   "iat": "Conoce a todo el equipo ({n})",
   "cat": [
@@ -708,7 +708,7 @@
    "metricas": "Kennzahlen",
    "automacoes": "Automatisierungen",
    "comunidade": "Community",
-   "remoto": "Medien aus der Ferne",
+   "remoto": "Remote-Medien",
    "legislacao": "Recht und Datenschutz"
   },
   "pilha": [
@@ -724,12 +724,12 @@
   "rel": "Neueste Versionen",
   "num": "In Zahlen",
   "stats": [
-   "Beiträge im Jahr",
+   "Beiträge in einem Jahr",
    "aktive Tage",
    "öffentliche Projekte",
    "Veröffentlichungen"
   ],
-  "ling": "Womit meine Projekte geschrieben sind",
+  "ling": "In welchen Sprachen meine Projekte geschrieben sind",
   "med": "Die Sprachen werden nach Dateigröße in meinen öffentlichen Projekten und in KCU Estúdio gemessen, ohne die fertigen Pakete. Von KI-Agenten geschriebener Code zählt mit.",
   "fora": "Jenseits des Codes",
   "forad": "Vor den Servern kamen die Bienenstöcke. Die Imkerei ist mein Beruf und hat geprägt, wie ich baue: geduldig sein, jeden Tag da sein und beobachten, wie Tausende kleiner Teile zusammenarbeiten.<br/>Ich starte außerdem <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, um zu zeigen, wie es geht.",
@@ -754,7 +754,7 @@
   ],
   "dia": "Cosa uso ogni giorno",
   "todas": "Vedi tutti gli strumenti",
-  "sobre": "Sono Gabriel, apicoltore e creatore indipendente di software in Portogallo. Creo app con l'IA, automatizzo il mio lavoro e gestisco i miei server in casa.<br/>Decido io cosa costruire, dirigo il lavoro e provo ogni risultato sulle mie macchine. La maggior parte del codice la scrivono agenti IA.",
+  "sobre": "Sono Gabriel, apicoltore e creatore indipendente di software in Portogallo. Creo app con l'IA, automatizzo il mio lavoro e gestisco i miei server in casa.<br/>Decido io cosa costruire, dirigo il lavoro e testo ogni risultato sulle mie macchine. La maggior parte del codice la scrivono agenti IA.",
   "agora": "In sviluppo",
   "c_estudio": "Creazione e montaggio video con l'IA, per Windows.",
   "c_lab": "Homelab, IA locale e strumenti gratuiti.",
@@ -855,7 +855,7 @@
   "ling": "In cosa sono scritti i miei progetti",
   "med": "I linguaggi sono misurati in base alla dimensione dei file nei miei progetti pubblici e in KCU Estúdio, senza i pacchetti già pronti. Conta anche il codice scritto dagli agenti IA.",
   "fora": "Oltre il codice",
-  "forad": "Prima dei server sono arrivati gli alveari. L'apicoltura è la mia professione e ha segnato il mio modo di costruire: avere pazienza, esserci ogni giorno e osservare come migliaia di piccole parti lavorano insieme.<br/>Sto anche iniziando <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, per mostrare come si fa.",
+  "forad": "Prima dei server sono arrivati gli alveari. L'apicoltura è la mia professione e ha segnato il mio modo di costruire: avere pazienza, esserci ogni giorno e osservare come migliaia di piccole parti lavorano insieme.<br/>Sto anche avviando <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, per mostrare come si fa.",
   "cel": "Ogni cella è un giorno reale su GitHub: {c} contributi in {d} giorni attivi nell'ultimo anno. L'ape raccoglie il polline dove ho lavorato e lo porta a casa.",
   "fim": "Fatto in Portogallo",
   "maqt": "Cosa fa ogni macchina"
