@@ -6,7 +6,7 @@
   "clips": "The same recording: raw, and edited with two of the app's styles.",
   "fer": "Free tools I share",
   "ferd": [
-   "what runs on each machine at home",
+   "a guide to building your own homelab",
    "how I organise my AI agents",
    "AI that runs on your own PC",
    "ready-to-use automations",
@@ -39,24 +39,24 @@
   "labd": "A small rack and a few computers at home. Each machine has one job, and whatever can run at home runs at home.",
   "maq": [
    [
-    "Mini PC with Proxmox",
-    "the services that stay on: DNS, automations, monitoring"
+    "Virtualisation",
+    "several systems on one computer, each in its own place"
    ],
    [
-    "Gaming PC",
-    "image, video and 3D with AI, and games"
+    "AI processing",
+    "text, image, video and 3D on my own machines"
    ],
    [
-    "Work PC",
-    "AI agents, the video studio and my apps"
+    "Self-hosted apps",
+    "tools I use every day without depending on a cloud"
    ],
    [
-    "Mac mini",
-    "text AI, always on"
+    "Media production",
+    "editing, captions and rendering"
    ],
    [
-    "Old laptop",
-    "only serves my public websites"
+    "Learning",
+    "trying things before I recommend them"
    ]
   ],
   "ver": "See the homelab website",
@@ -120,7 +120,7 @@
   "forad": "Before the servers, there were the hives. Beekeeping is my profession, and it shaped the way I build: be patient, show up every day, and watch how thousands of small parts work together.<br/>I'm also starting <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, to show how it's done.",
   "cel": "Each cell is a real day on GitHub: {c} contributions on {d} active days in the last year. The bee collects pollen where I worked and takes it home.",
   "fim": "Made in Portugal",
-  "maqt": "What each machine does"
+  "maqt": "What it is for"
  },
  "pt-PT": {
   "n": "Português (Portugal)",
@@ -129,7 +129,7 @@
   "clips": "A mesma gravação: em bruto e editada com dois dos estilos da app.",
   "fer": "Ferramentas grátis que partilho",
   "ferd": [
-   "o que corre em cada máquina cá de casa",
+   "um guia para montares o teu homelab",
    "como organizo os meus agentes de IA",
    "IA que corre no teu PC",
    "automações prontas a usar",
@@ -162,24 +162,24 @@
   "labd": "Um rack pequeno e alguns computadores em casa. Cada máquina tem uma função, e o que pode correr em casa corre em casa.",
   "maq": [
    [
-    "Mini PC com Proxmox",
-    "os serviços sempre ligados: DNS, automações, monitorização"
+    "Virtualização",
+    "vários sistemas num só computador, cada um no seu sítio"
    ],
    [
-    "PC de jogos",
-    "imagem, vídeo e 3D com IA, e jogos"
+    "Processamento de IA",
+    "texto, imagem, vídeo e 3D nas minhas máquinas"
    ],
    [
-    "PC de trabalho",
-    "agentes de IA, o estúdio de vídeo e as minhas apps"
+    "Aplicações próprias",
+    "ferramentas do dia a dia sem depender de uma nuvem"
    ],
    [
-    "Mac mini",
-    "IA de texto, sempre ligado"
+    "Produção de vídeo",
+    "edição, legendas e renderização"
    ],
    [
-    "Portátil antigo",
-    "só serve os meus sites públicos"
+    "Aprender",
+    "experimentar antes de recomendar"
    ]
   ],
   "ver": "Ver o site do homelab",
@@ -243,7 +243,7 @@
   "forad": "Antes dos servidores vieram as colmeias. A apicultura é a minha profissão e marcou a forma como construo: ter paciência, aparecer todos os dias e reparar em como milhares de peças pequenas trabalham juntas.<br/>Estou também a começar o <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, para mostrar como se faz.",
   "cel": "Cada célula é um dia verdadeiro no GitHub: {c} contribuições em {d} dias ativos no último ano. A abelha recolhe pólen onde trabalhei e leva-o para casa.",
   "fim": "Feito em Portugal",
-  "maqt": "O que faz cada máquina"
+  "maqt": "Para que serve"
  },
  "pt-BR": {
   "n": "Português (Brasil)",
@@ -252,7 +252,7 @@
   "clips": "A mesma gravação: original e editada com dois dos estilos do aplicativo.",
   "fer": "Ferramentas grátis que compartilho",
   "ferd": [
-   "o que roda em cada máquina aqui de casa",
+   "um guia para montar o seu homelab",
    "como organizo meus agentes de IA",
    "IA que roda no seu PC",
    "automações prontas para usar",
@@ -285,24 +285,24 @@
   "labd": "Um rack pequeno e alguns computadores em casa. Cada máquina tem uma função, e o que pode rodar em casa roda em casa.",
   "maq": [
    [
-    "Mini PC com Proxmox",
-    "os serviços sempre ligados: DNS, automações, monitoramento"
+    "Virtualização",
+    "vários sistemas em um só computador, cada um no seu lugar"
    ],
    [
-    "PC gamer",
-    "imagem, vídeo e 3D com IA, e jogos"
+    "Processamento de IA",
+    "texto, imagem, vídeo e 3D nas minhas máquinas"
    ],
    [
-    "PC de trabalho",
-    "agentes de IA, o estúdio de vídeo e meus aplicativos"
+    "Aplicativos próprios",
+    "ferramentas do dia a dia sem depender de uma nuvem"
    ],
    [
-    "Mac mini",
-    "IA de texto, sempre ligado"
+    "Produção de vídeo",
+    "edição, legendas e renderização"
    ],
    [
-    "Notebook antigo",
-    "só hospeda meus sites públicos"
+    "Aprender",
+    "testar antes de recomendar"
    ]
   ],
   "ver": "Ver o site do homelab",
@@ -366,7 +366,7 @@
   "forad": "Antes dos servidores vieram as colmeias. A apicultura é minha profissão e marcou meu jeito de construir: ter paciência, aparecer todos os dias e observar como milhares de peças pequenas trabalham juntas.<br/>Também estou começando o <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, para mostrar como se faz.",
   "cel": "Cada célula é um dia real no GitHub: {c} contribuições em {d} dias ativos no último ano. A abelha coleta pólen onde trabalhei e leva para casa.",
   "fim": "Feito em Portugal",
-  "maqt": "O que faz cada máquina"
+  "maqt": "Para que serve"
  },
  "es": {
   "n": "Español",
@@ -375,7 +375,7 @@
   "clips": "La misma grabación: en bruto y editada con dos de los estilos de la aplicación.",
   "fer": "Herramientas gratuitas que comparto",
   "ferd": [
-   "qué funciona en cada máquina de casa",
+   "una guía para montar tu propio homelab",
    "cómo organizo mis agentes de IA",
    "IA que funciona en tu propio PC",
    "automatizaciones listas para usar",
@@ -408,24 +408,24 @@
   "labd": "Un rack pequeño y algunos ordenadores en casa. Cada máquina tiene una función, y lo que puede funcionar en casa funciona en casa.",
   "maq": [
    [
-    "Mini PC con Proxmox",
-    "los servicios siempre encendidos: DNS, automatizaciones, supervisión"
+    "Virtualización",
+    "varios sistemas en un solo ordenador, cada uno en su sitio"
    ],
    [
-    "PC de juegos",
-    "imagen, vídeo y 3D con IA, y juegos"
+    "Procesamiento de IA",
+    "texto, imagen, vídeo y 3D en mis propias máquinas"
    ],
    [
-    "PC de trabajo",
-    "agentes de IA, el estudio de vídeo y mis aplicaciones"
+    "Aplicaciones propias",
+    "herramientas de cada día sin depender de una nube"
    ],
    [
-    "Mac mini",
-    "IA de texto, siempre encendido"
+    "Producción de vídeo",
+    "edición, subtítulos y renderizado"
    ],
    [
-    "Portátil antiguo",
-    "solo aloja mis sitios web públicos"
+    "Aprender",
+    "probar antes de recomendar"
    ]
   ],
   "ver": "Ver el sitio del homelab",
@@ -489,7 +489,7 @@
   "forad": "Antes de los servidores llegaron las colmenas. La apicultura es mi profesión y marcó mi forma de construir: tener paciencia, estar ahí cada día y observar cómo miles de piezas pequeñas trabajan juntas.<br/>También estoy empezando <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, para mostrar cómo se hace.",
   "cel": "Cada celda es un día real en GitHub: {c} contribuciones en {d} días activos en el último año. La abeja recoge polen donde trabajé y lo lleva a casa.",
   "fim": "Hecho en Portugal",
-  "maqt": "Qué hace cada máquina"
+  "maqt": "Para qué sirve"
  },
  "fr": {
   "n": "Français",
@@ -498,7 +498,7 @@
   "clips": "Le même enregistrement : brut, puis monté avec deux des styles de l'application.",
   "fer": "Outils gratuits que je partage",
   "ferd": [
-   "ce qui tourne sur chaque machine à la maison",
+   "un guide pour monter ton propre homelab",
    "comment j'organise mes agents IA",
    "une IA qui tourne sur votre PC",
    "des automatisations prêtes à l'emploi",
@@ -531,24 +531,24 @@
   "labd": "Un petit rack et quelques ordinateurs à la maison. Chaque machine a un rôle, et ce qui peut tourner à la maison tourne à la maison.",
   "maq": [
    [
-    "Mini PC avec Proxmox",
-    "les services toujours allumés : DNS, automatisations, surveillance"
+    "Virtualisation",
+    "plusieurs systèmes sur un seul ordinateur, chacun à sa place"
    ],
    [
-    "PC de jeu",
-    "image, vidéo et 3D avec l'IA, et les jeux"
+    "Calcul pour l'IA",
+    "texte, image, vidéo et 3D sur mes propres machines"
    ],
    [
-    "PC de travail",
-    "agents IA, le studio vidéo et mes applications"
+    "Applications auto-hébergées",
+    "mes outils de tous les jours, sans dépendre d'un cloud"
    ],
    [
-    "Mac mini",
-    "IA de texte, toujours allumé"
+    "Production vidéo",
+    "montage, sous-titres et rendu"
    ],
    [
-    "Ancien portable",
-    "héberge uniquement mes sites publics"
+    "Apprendre",
+    "essayer avant de recommander"
    ]
   ],
   "ver": "Voir le site du homelab",
@@ -612,7 +612,7 @@
   "forad": "Avant les serveurs, il y a eu les ruches. L'apiculture est mon métier et elle a façonné ma manière de construire : être patient, être là chaque jour et observer comment des milliers de petites pièces travaillent ensemble.<br/>Je lance aussi <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, pour montrer comment on fait.",
   "cel": "Chaque cellule est un vrai jour sur GitHub : {c} contributions sur {d} jours actifs au cours de la dernière année. L'abeille récolte le pollen là où j'ai travaillé et le rapporte à la ruche.",
   "fim": "Fait au Portugal",
-  "maqt": "Le rôle de chaque machine"
+  "maqt": "À quoi il sert"
  },
  "de": {
   "n": "Deutsch",
@@ -621,7 +621,7 @@
   "clips": "Dieselbe Aufnahme: unbearbeitet und mit zwei Stilen der App geschnitten.",
   "fer": "Kostenlose Werkzeuge, die ich teile",
   "ferd": [
-   "was auf jedem Rechner zu Hause läuft",
+   "eine Anleitung für dein eigenes Homelab",
    "wie ich meine KI-Agenten organisiere",
    "KI, die auf deinem eigenen PC läuft",
    "fertige Automatisierungen",
@@ -654,24 +654,24 @@
   "labd": "Ein kleines Rack und ein paar Computer zu Hause. Jeder Rechner hat eine Aufgabe, und was zu Hause laufen kann, läuft zu Hause.",
   "maq": [
    [
-    "Mini-PC mit Proxmox",
-    "die Dienste, die immer laufen: DNS, Automatisierungen, Überwachung"
+    "Virtualisierung",
+    "mehrere Systeme auf einem Computer, jedes für sich"
    ],
    [
-    "Gaming-PC",
-    "Bild, Video und 3D mit KI, und Spiele"
+    "KI-Berechnungen",
+    "Text, Bild, Video und 3D auf meinen eigenen Rechnern"
    ],
    [
-    "Arbeits-PC",
-    "KI-Agenten, das Videostudio und meine Apps"
+    "Selbst gehostete Apps",
+    "Werkzeuge für jeden Tag, ohne von einer Cloud abzuhängen"
    ],
    [
-    "Mac mini",
-    "Text-KI, immer eingeschaltet"
+    "Videoproduktion",
+    "Schnitt, Untertitel und Rendering"
    ],
    [
-    "Alter Laptop",
-    "stellt nur meine öffentlichen Websites bereit"
+    "Lernen",
+    "ausprobieren, bevor ich etwas empfehle"
    ]
   ],
   "ver": "Zur Homelab-Website",
@@ -735,7 +735,7 @@
   "forad": "Vor den Servern kamen die Bienenstöcke. Die Imkerei ist mein Beruf und hat geprägt, wie ich baue: geduldig sein, jeden Tag da sein und beobachten, wie Tausende kleiner Teile zusammenarbeiten.<br/>Ich starte außerdem <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, um zu zeigen, wie es geht.",
   "cel": "Jede Zelle ist ein echter Tag auf GitHub: {c} Beiträge an {d} aktiven Tagen im letzten Jahr. Die Biene sammelt Pollen, wo ich gearbeitet habe, und bringt ihn nach Hause.",
   "fim": "Gemacht in Portugal",
-  "maqt": "Was jeder Rechner macht"
+  "maqt": "Wofür es da ist"
  },
  "it": {
   "n": "Italiano",
@@ -744,7 +744,7 @@
   "clips": "La stessa registrazione: grezza e montata con due degli stili dell'app.",
   "fer": "Strumenti gratuiti che condivido",
   "ferd": [
-   "cosa gira su ogni macchina in casa",
+   "una guida per costruire il tuo homelab",
    "come organizzo i miei agenti IA",
    "IA che gira sul tuo PC",
    "automazioni pronte all'uso",
@@ -777,24 +777,24 @@
   "labd": "Un piccolo rack e alcuni computer in casa. Ogni macchina ha un compito, e ciò che può girare in casa gira in casa.",
   "maq": [
    [
-    "Mini PC con Proxmox",
-    "i servizi sempre accesi: DNS, automazioni, monitoraggio"
+    "Virtualizzazione",
+    "più sistemi su un solo computer, ognuno al suo posto"
    ],
    [
-    "PC da gioco",
-    "immagini, video e 3D con l'IA, e giochi"
+    "Calcolo per l'IA",
+    "testo, immagini, video e 3D sulle mie macchine"
    ],
    [
-    "PC da lavoro",
-    "agenti IA, lo studio video e le mie app"
+    "App self-hosted",
+    "strumenti di ogni giorno senza dipendere da un cloud"
    ],
    [
-    "Mac mini",
-    "IA testuale, sempre acceso"
+    "Produzione video",
+    "montaggio, sottotitoli e rendering"
    ],
    [
-    "Vecchio portatile",
-    "ospita solo i miei siti pubblici"
+    "Imparare",
+    "provare prima di consigliare"
    ]
   ],
   "ver": "Vedi il sito dell'homelab",
@@ -858,6 +858,6 @@
   "forad": "Prima dei server sono arrivati gli alveari. L'apicoltura è la mia professione e ha segnato il mio modo di costruire: avere pazienza, esserci ogni giorno e osservare come migliaia di piccole parti lavorano insieme.<br/>Sto anche avviando <a href=\"https://mel.gguerreiro232.com/\">Mel da Serra</a>, per mostrare come si fa.",
   "cel": "Ogni cella è un giorno reale su GitHub: {c} contributi in {d} giorni attivi nell'ultimo anno. L'ape raccoglie il polline dove ho lavorato e lo porta a casa.",
   "fim": "Fatto in Portogallo",
-  "maqt": "Cosa fa ogni macchina"
+  "maqt": "A cosa serve"
  }
 }

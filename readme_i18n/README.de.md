@@ -43,14 +43,14 @@
 <p align="center"><a href="https://homelab.gguerreiro232.com/"><b>Zur Homelab-Website</b></a></p>
 
 <details>
-<summary align="center"><b>Was jeder Rechner macht</b></summary>
+<summary align="center"><b>Wofür es da ist</b></summary>
 
 <table align="center">
-  <tr><td><b>Mini-PC mit Proxmox</b></td><td>die Dienste, die immer laufen: DNS, Automatisierungen, Überwachung</td></tr>
-  <tr><td><b>Gaming-PC</b></td><td>Bild, Video und 3D mit KI, und Spiele</td></tr>
-  <tr><td><b>Arbeits-PC</b></td><td>KI-Agenten, das Videostudio und meine Apps</td></tr>
-  <tr><td><b>Mac mini</b></td><td>Text-KI, immer eingeschaltet</td></tr>
-  <tr><td><b>Alter Laptop</b></td><td>stellt nur meine öffentlichen Websites bereit</td></tr>
+  <tr><td><b>Virtualisierung</b></td><td>mehrere Systeme auf einem Computer, jedes für sich</td></tr>
+  <tr><td><b>KI-Berechnungen</b></td><td>Text, Bild, Video und 3D auf meinen eigenen Rechnern</td></tr>
+  <tr><td><b>Selbst gehostete Apps</b></td><td>Werkzeuge für jeden Tag, ohne von einer Cloud abzuhängen</td></tr>
+  <tr><td><b>Videoproduktion</b></td><td>Schnitt, Untertitel und Rendering</td></tr>
+  <tr><td><b>Lernen</b></td><td>ausprobieren, bevor ich etwas empfehle</td></tr>
 </table>
 
 </details>
@@ -59,7 +59,7 @@
 <summary align="center"><b>Kostenlose Werkzeuge, die ich teile</b></summary>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>was auf jedem Rechner zu Hause läuft</td></tr>
+  <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>eine Anleitung für dein eigenes Homelab</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-agentes"><b>kcu-agentes</b></a></td><td>wie ich meine KI-Agenten organisiere</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-ia-local"><b>kcu-ia-local</b></a></td><td>KI, die auf deinem eigenen PC läuft</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes"><b>kcu-automacoes</b></a></td><td>fertige Automatisierungen</td></tr>

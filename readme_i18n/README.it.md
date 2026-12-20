@@ -43,14 +43,14 @@
 <p align="center"><a href="https://homelab.gguerreiro232.com/"><b>Vedi il sito dell'homelab</b></a></p>
 
 <details>
-<summary align="center"><b>Cosa fa ogni macchina</b></summary>
+<summary align="center"><b>A cosa serve</b></summary>
 
 <table align="center">
-  <tr><td><b>Mini PC con Proxmox</b></td><td>i servizi sempre accesi: DNS, automazioni, monitoraggio</td></tr>
-  <tr><td><b>PC da gioco</b></td><td>immagini, video e 3D con l'IA, e giochi</td></tr>
-  <tr><td><b>PC da lavoro</b></td><td>agenti IA, lo studio video e le mie app</td></tr>
-  <tr><td><b>Mac mini</b></td><td>IA testuale, sempre acceso</td></tr>
-  <tr><td><b>Vecchio portatile</b></td><td>ospita solo i miei siti pubblici</td></tr>
+  <tr><td><b>Virtualizzazione</b></td><td>più sistemi su un solo computer, ognuno al suo posto</td></tr>
+  <tr><td><b>Calcolo per l'IA</b></td><td>testo, immagini, video e 3D sulle mie macchine</td></tr>
+  <tr><td><b>App self-hosted</b></td><td>strumenti di ogni giorno senza dipendere da un cloud</td></tr>
+  <tr><td><b>Produzione video</b></td><td>montaggio, sottotitoli e rendering</td></tr>
+  <tr><td><b>Imparare</b></td><td>provare prima di consigliare</td></tr>
 </table>
 
 </details>
@@ -59,7 +59,7 @@
 <summary align="center"><b>Strumenti gratuiti che condivido</b></summary>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>cosa gira su ogni macchina in casa</td></tr>
+  <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>una guida per costruire il tuo homelab</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-agentes"><b>kcu-agentes</b></a></td><td>come organizzo i miei agenti IA</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-ia-local"><b>kcu-ia-local</b></a></td><td>IA che gira sul tuo PC</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes"><b>kcu-automacoes</b></a></td><td>automazioni pronte all'uso</td></tr>

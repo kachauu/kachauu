@@ -43,14 +43,14 @@
 <p align="center"><a href="https://homelab.gguerreiro232.com/"><b>Voir le site du homelab</b></a></p>
 
 <details>
-<summary align="center"><b>Le rôle de chaque machine</b></summary>
+<summary align="center"><b>À quoi il sert</b></summary>
 
 <table align="center">
-  <tr><td><b>Mini PC avec Proxmox</b></td><td>les services toujours allumés : DNS, automatisations, surveillance</td></tr>
-  <tr><td><b>PC de jeu</b></td><td>image, vidéo et 3D avec l'IA, et les jeux</td></tr>
-  <tr><td><b>PC de travail</b></td><td>agents IA, le studio vidéo et mes applications</td></tr>
-  <tr><td><b>Mac mini</b></td><td>IA de texte, toujours allumé</td></tr>
-  <tr><td><b>Ancien portable</b></td><td>héberge uniquement mes sites publics</td></tr>
+  <tr><td><b>Virtualisation</b></td><td>plusieurs systèmes sur un seul ordinateur, chacun à sa place</td></tr>
+  <tr><td><b>Calcul pour l'IA</b></td><td>texte, image, vidéo et 3D sur mes propres machines</td></tr>
+  <tr><td><b>Applications auto-hébergées</b></td><td>mes outils de tous les jours, sans dépendre d'un cloud</td></tr>
+  <tr><td><b>Production vidéo</b></td><td>montage, sous-titres et rendu</td></tr>
+  <tr><td><b>Apprendre</b></td><td>essayer avant de recommander</td></tr>
 </table>
 
 </details>
@@ -59,7 +59,7 @@
 <summary align="center"><b>Outils gratuits que je partage</b></summary>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>ce qui tourne sur chaque machine à la maison</td></tr>
+  <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>un guide pour monter ton propre homelab</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-agentes"><b>kcu-agentes</b></a></td><td>comment j'organise mes agents IA</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-ia-local"><b>kcu-ia-local</b></a></td><td>une IA qui tourne sur votre PC</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes"><b>kcu-automacoes</b></a></td><td>des automatisations prêtes à l'emploi</td></tr>

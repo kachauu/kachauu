@@ -43,14 +43,14 @@
 <p align="center"><a href="https://homelab.gguerreiro232.com/"><b>Ver el sitio del homelab</b></a></p>
 
 <details>
-<summary align="center"><b>Qué hace cada máquina</b></summary>
+<summary align="center"><b>Para qué sirve</b></summary>
 
 <table align="center">
-  <tr><td><b>Mini PC con Proxmox</b></td><td>los servicios siempre encendidos: DNS, automatizaciones, supervisión</td></tr>
-  <tr><td><b>PC de juegos</b></td><td>imagen, vídeo y 3D con IA, y juegos</td></tr>
-  <tr><td><b>PC de trabajo</b></td><td>agentes de IA, el estudio de vídeo y mis aplicaciones</td></tr>
-  <tr><td><b>Mac mini</b></td><td>IA de texto, siempre encendido</td></tr>
-  <tr><td><b>Portátil antiguo</b></td><td>solo aloja mis sitios web públicos</td></tr>
+  <tr><td><b>Virtualización</b></td><td>varios sistemas en un solo ordenador, cada uno en su sitio</td></tr>
+  <tr><td><b>Procesamiento de IA</b></td><td>texto, imagen, vídeo y 3D en mis propias máquinas</td></tr>
+  <tr><td><b>Aplicaciones propias</b></td><td>herramientas de cada día sin depender de una nube</td></tr>
+  <tr><td><b>Producción de vídeo</b></td><td>edición, subtítulos y renderizado</td></tr>
+  <tr><td><b>Aprender</b></td><td>probar antes de recomendar</td></tr>
 </table>
 
 </details>
@@ -59,7 +59,7 @@
 <summary align="center"><b>Herramientas gratuitas que comparto</b></summary>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>qué funciona en cada máquina de casa</td></tr>
+  <tr><td><a href="https://github.com/KCUuLAB/kcu-stack"><b>kcu-stack</b></a></td><td>una guía para montar tu propio homelab</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-agentes"><b>kcu-agentes</b></a></td><td>cómo organizo mis agentes de IA</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-ia-local"><b>kcu-ia-local</b></a></td><td>IA que funciona en tu propio PC</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes"><b>kcu-automacoes</b></a></td><td>automatizaciones listas para usar</td></tr>
