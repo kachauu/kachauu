@@ -28,5 +28,5 @@ jobs:
           rm -rf scripts/__pycache__
           git add assets data README.md readme_i18n
           git diff --cached --quiet && exit 0
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Automatic update: contributions, releases and videos"
+          git -c user.name="kachauu" -c user.email="52498013+kachauu@users.noreply.github.com" commit -m "Automatic update: contributions, releases and videos"
           git push
