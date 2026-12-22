@@ -28,7 +28,7 @@
 
 <p align="center"><b>KCU Estúdio</b> ist ein KI-Videostudio, das auf deinem eigenen Windows-PC läuft: Editor mit Zeitleiste, animierte Untertitel, Sprecherstimme und fertige Videostile.<br/>Die App ist auf Portugiesisch. Es gibt einen kostenlosen Plan, ohne Schlüssel und ohne Zeitlimit.</p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Website</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Herunterladen</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Anleitung</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Community</b></a><br/><sub>Neueste Version: 1.9.9, 2026‑12‑20</sub></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Website</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Herunterladen</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Anleitung</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Community</b></a><br/><sub>Neueste Version: 1.9.10, 2026‑12‑22</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="Dieselbe Aufnahme: unbearbeitet und mit zwei Stilen der App geschnitten." src="../assets/clips.webp" width="600"></picture><br/><sub>Dieselbe Aufnahme: unbearbeitet und mit zwei Stilen der App geschnitten.</sub></p>
 
@@ -190,7 +190,7 @@
 <h2 align="center">Neueste Versionen</h2>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.9"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.9 · instalador</td><td>2026‑12‑20</td></tr>
+  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.10"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.10</td><td>2026‑12‑22</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-painel-pcs/releases/tag/v0.1.0"><b>kcu-painel-pcs</b></a></td><td>v0.1.0</td><td>2026‑12‑13</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-window/releases/tag/v0.3.0"><b>kcu-window</b></a></td><td>v0.3.0: pedidos para um painel de PCs</td><td>2026‑12‑09</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes/releases/tag/ep01"><b>kcu-automacoes</b></a></td><td>ep01: conselho de IAs</td><td>2026‑12‑03</td></tr>
@@ -198,7 +198,7 @@
 
 <h2 align="center">In Zahlen</h2>
 
-<p align="center"><img alt="2523 Beiträge in einem Jahr · 64 aktive Tage · 11 öffentliche Projekte · 11 Veröffentlichungen" src="../assets/numbers-de.svg" width="600"></p>
+<p align="center"><img alt="2528 Beiträge in einem Jahr · 65 aktive Tage · 11 öffentliche Projekte · 12 Veröffentlichungen" src="../assets/numbers-de.svg" width="600"></p>
 <p align="center"><sub>Die Sprachen werden nach Dateigröße in meinen öffentlichen Projekten und in KCU Estúdio gemessen, ohne die fertigen Pakete. Von KI-Agenten geschriebener Code zählt mit.</sub></p>
 
 <h2 align="center">🐝 Jenseits des Codes</h2>
@@ -206,6 +206,6 @@
 <p align="center">Vor den Servern kamen die Bienenstöcke. Die Imkerei ist mein Beruf und hat geprägt, wie ich baue: geduldig sein, jeden Tag da sein und beobachten, wie Tausende kleiner Teile zusammenarbeiten.<br/>Ich starte außerdem <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, um zu zeigen, wie es geht.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Jenseits des Codes" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Jede Zelle ist ein echter Tag auf GitHub: 2523 Beiträge an 64 aktiven Tagen im letzten Jahr. Die Biene sammelt Pollen, wo ich gearbeitet habe, und bringt ihn nach Hause.</sub></p>
+<p align="center"><sub>Jede Zelle ist ein echter Tag auf GitHub: 2528 Beiträge an 65 aktiven Tagen im letzten Jahr. Die Biene sammelt Pollen, wo ich gearbeitet habe, und bringt ihn nach Hause.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Gemacht in Portugal</sub></p>

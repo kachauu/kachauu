@@ -1,18 +1,18 @@
 {
- "contribuicoes": 2523,
- "dias": 64,
+ "contribuicoes": 2528,
+ "dias": 65,
  "estudio": {
-  "data": "2026-12-20",
-  "versao": "1.9.9"
+  "data": "2026-12-22",
+  "versao": "1.9.10"
  },
  "projetos": 11,
  "releases": [
   {
-   "data": "2026-12-20",
-   "nome": "KCU Estúdio 1.9.9 · instalador",
+   "data": "2026-12-22",
+   "nome": "KCU Estúdio 1.9.10",
    "projeto": "kcu-studio",
    "repo": "KCU-Estudio/kcu-studio",
-   "versao": "v1.9.9"
+   "versao": "v1.9.10"
   },
   {
    "data": "2026-12-13",
@@ -36,6 +36,6 @@
    "versao": "ep01"
   }
  ],
- "versoes": 11,
+ "versoes": 12,
  "videos": []
 }
