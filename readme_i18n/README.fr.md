@@ -198,7 +198,7 @@
 
 <h2 align="center">En chiffres</h2>
 
-<p align="center"><img alt="2534 contributions en un an · 65 jours actifs · 11 projets publics · 13 versions publiées" src="../assets/numbers-fr.svg" width="600"></p>
+<p align="center"><img alt="2535 contributions en un an · 65 jours actifs · 11 projets publics · 13 versions publiées" src="../assets/numbers-fr.svg" width="600"></p>
 <p align="center"><sub>Les langages sont mesurés selon la taille des fichiers de mes projets publics et de KCU Estúdio, sans les packs prêts à l'emploi. Le code écrit par les agents IA est aussi compté.</sub></p>
 
 <h2 align="center">🐝 Au-delà du code</h2>
@@ -206,6 +206,6 @@
 <p align="center">Avant les serveurs, il y a eu les ruches. L'apiculture est mon métier et elle a façonné ma manière de construire : être patient, être là chaque jour et observer comment des milliers de petites pièces travaillent ensemble.<br/>Je lance aussi <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, pour montrer comment on fait.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Au-delà du code" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Chaque cellule est un vrai jour sur GitHub : 2534 contributions sur 65 jours actifs au cours de la dernière année. L'abeille récolte le pollen là où j'ai travaillé et le rapporte à la ruche.</sub></p>
+<p align="center"><sub>Chaque cellule est un vrai jour sur GitHub : 2535 contributions sur 65 jours actifs au cours de la dernière année. L'abeille récolte le pollen là où j'ai travaillé et le rapporte à la ruche.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Fait au Portugal</sub></p>
