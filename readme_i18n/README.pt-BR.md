@@ -198,7 +198,7 @@
 
 <h2 align="center">Em números</h2>
 
-<p align="center"><img alt="2536 contribuições em um ano · 66 dias ativos · 11 projetos públicos · 13 versões publicadas" src="../assets/numbers-pt-BR.svg" width="600"></p>
+<p align="center"><img alt="2863 contribuições em um ano · 67 dias ativos · 11 projetos públicos · 13 versões publicadas" src="../assets/numbers-pt-BR.svg" width="600"></p>
 <p align="center"><sub>As linguagens são medidas pelo tamanho dos arquivos nos meus projetos públicos e no KCU Estúdio, sem os pacotes prontos. Conta também o código escrito pelos agentes de IA.</sub></p>
 
 <h2 align="center">🐝 Além do código</h2>
@@ -206,6 +206,6 @@
 <p align="center">Antes dos servidores vieram as colmeias. A apicultura é minha profissão e marcou meu jeito de construir: ter paciência, aparecer todos os dias e observar como milhares de peças pequenas trabalham juntas.<br/>Também estou começando o <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, para mostrar como se faz.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Além do código" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Cada célula é um dia real no GitHub: 2536 contribuições em 66 dias ativos no último ano. A abelha coleta pólen onde trabalhei e leva para casa.</sub></p>
+<p align="center"><sub>Cada célula é um dia real no GitHub: 2863 contribuições em 67 dias ativos no último ano. A abelha coleta pólen onde trabalhei e leva para casa.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Feito em Portugal</sub></p>

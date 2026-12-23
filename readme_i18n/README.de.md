@@ -198,7 +198,7 @@
 
 <h2 align="center">In Zahlen</h2>
 
-<p align="center"><img alt="2536 Beiträge in einem Jahr · 66 aktive Tage · 11 öffentliche Projekte · 13 Veröffentlichungen" src="../assets/numbers-de.svg" width="600"></p>
+<p align="center"><img alt="2863 Beiträge in einem Jahr · 67 aktive Tage · 11 öffentliche Projekte · 13 Veröffentlichungen" src="../assets/numbers-de.svg" width="600"></p>
 <p align="center"><sub>Die Sprachen werden nach Dateigröße in meinen öffentlichen Projekten und in KCU Estúdio gemessen, ohne die fertigen Pakete. Von KI-Agenten geschriebener Code zählt mit.</sub></p>
 
 <h2 align="center">🐝 Jenseits des Codes</h2>
@@ -206,6 +206,6 @@
 <p align="center">Vor den Servern kamen die Bienenstöcke. Die Imkerei ist mein Beruf und hat geprägt, wie ich baue: geduldig sein, jeden Tag da sein und beobachten, wie Tausende kleiner Teile zusammenarbeiten.<br/>Ich starte außerdem <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, um zu zeigen, wie es geht.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Jenseits des Codes" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Jede Zelle ist ein echter Tag auf GitHub: 2536 Beiträge an 66 aktiven Tagen im letzten Jahr. Die Biene sammelt Pollen, wo ich gearbeitet habe, und bringt ihn nach Hause.</sub></p>
+<p align="center"><sub>Jede Zelle ist ein echter Tag auf GitHub: 2863 Beiträge an 67 aktiven Tagen im letzten Jahr. Die Biene sammelt Pollen, wo ich gearbeitet habe, und bringt ihn nach Hause.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Gemacht in Portugal</sub></p>
