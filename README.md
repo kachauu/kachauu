@@ -26,13 +26,13 @@
 
 <p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="You record. The Studio edits." src="./assets/studio-en.webp" width="960"></a></p>
 
-<p align="center"><b>KCU Estúdio</b> is an AI video studio that runs on your own Windows PC: timeline editor, animated captions, narration and ready-made video styles.<br/>The app is in Portuguese. There is a free plan with no key and no time limit.</p>
+<p align="center"><b>KCU Estúdio</b> is an AI video studio that runs on your own Windows PC: timeline editor, animated captions, narration and ready-made video styles.<br/>The app speaks 10 languages, with Portuguese from Portugal and from Brazil. There is a free plan with no key and no time limit.</p>
 
 <p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Website</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Download</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guide</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Community</b></a><br/><sub>Latest version: 1.9.13, 2026‑12‑24</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/clips-static.webp"><img alt="The same recording: raw, and edited with two of the app&#x27;s styles." src="./assets/clips.webp" width="600"></picture><br/><sub>The same recording: raw, and edited with two of the app's styles.</sub></p>
 
-<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="The real editor, as it looks in version 1.9.9" src="./assets/editor.webp" width="760"></a><br/><sub>The real editor, as it looks in version 1.9.9</sub></p>
+<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="The real editor, as it looks in version 1.9.13" src="./assets/editor.webp" width="760"></a><br/><sub>The real editor, as it looks in version 1.9.13</sub></p>
 
 <h2 align="center">My homelab</h2>
 

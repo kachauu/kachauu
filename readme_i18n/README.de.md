@@ -26,13 +26,13 @@
 
 <p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="Du nimmst auf. Das Studio schneidet." src="../assets/studio-de.webp" width="960"></a></p>
 
-<p align="center"><b>KCU Estúdio</b> ist ein KI-Videostudio, das auf deinem eigenen Windows-PC läuft: Editor mit Zeitleiste, animierte Untertitel, Sprecherstimme und fertige Videostile.<br/>Die App ist auf Portugiesisch. Es gibt einen kostenlosen Plan, ohne Schlüssel und ohne Zeitlimit.</p>
+<p align="center"><b>KCU Estúdio</b> ist ein KI-Videostudio, das auf deinem eigenen Windows-PC läuft: Editor mit Zeitleiste, animierte Untertitel, Sprecherstimme und fertige Videostile.<br/>Die App spricht 10 Sprachen, mit Portugiesisch aus Portugal und aus Brasilien. Es gibt einen kostenlosen Plan, ohne Schlüssel und ohne Zeitlimit.</p>
 
 <p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Website</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Herunterladen</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Anleitung</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Community</b></a><br/><sub>Neueste Version: 1.9.13, 2026‑12‑24</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="Dieselbe Aufnahme: unbearbeitet und mit zwei Stilen der App geschnitten." src="../assets/clips.webp" width="600"></picture><br/><sub>Dieselbe Aufnahme: unbearbeitet und mit zwei Stilen der App geschnitten.</sub></p>
 
-<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="Der echte Editor, wie er in Version 1.9.9 aussieht" src="../assets/editor.webp" width="760"></a><br/><sub>Der echte Editor, wie er in Version 1.9.9 aussieht</sub></p>
+<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="Der echte Editor, wie er in Version 1.9.13 aussieht" src="../assets/editor.webp" width="760"></a><br/><sub>Der echte Editor, wie er in Version 1.9.13 aussieht</sub></p>
 
 <h2 align="center">Mein Homelab</h2>
 

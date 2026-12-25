@@ -26,13 +26,13 @@
 
 <p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="Vous filmez. Le Studio monte." src="../assets/studio-fr.webp" width="960"></a></p>
 
-<p align="center"><b>KCU Estúdio</b> est un studio vidéo avec IA qui fonctionne sur votre propre PC Windows : éditeur avec timeline, sous-titres animés, narration et styles vidéo prêts à l'emploi.<br/>L'application est en portugais. Il existe une offre gratuite, sans clé et sans limite de durée.</p>
+<p align="center"><b>KCU Estúdio</b> est un studio vidéo avec IA qui fonctionne sur votre propre PC Windows : éditeur avec timeline, sous-titres animés, narration et styles vidéo prêts à l'emploi.<br/>L'application parle 10 langues, avec le portugais du Portugal et celui du Brésil. Il existe une offre gratuite, sans clé et sans limite de durée.</p>
 
 <p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Site</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Télécharger</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guide</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Communauté</b></a><br/><sub>Dernière version : 1.9.13, 2026‑12‑24</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="Le même enregistrement : brut, puis monté avec deux des styles de l&#x27;application." src="../assets/clips.webp" width="600"></picture><br/><sub>Le même enregistrement : brut, puis monté avec deux des styles de l'application.</sub></p>
 
-<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="Le véritable éditeur, tel qu'il est dans la version 1.9.9" src="../assets/editor.webp" width="760"></a><br/><sub>Le véritable éditeur, tel qu'il est dans la version 1.9.9</sub></p>
+<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="Le véritable éditeur, tel qu'il est dans la version 1.9.13" src="../assets/editor.webp" width="760"></a><br/><sub>Le véritable éditeur, tel qu'il est dans la version 1.9.13</sub></p>
 
 <h2 align="center">Mon homelab</h2>
 

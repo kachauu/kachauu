@@ -26,13 +26,13 @@
 
 <p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="Você grava. O Estúdio edita." src="../assets/studio-pt-BR.webp" width="960"></a></p>
 
-<p align="center">O <b>KCU Estúdio</b> é um estúdio de vídeo com IA que roda no seu PC com Windows: editor com linha do tempo, legendas animadas, narração e estilos de vídeo prontos.<br/>O aplicativo está em português de Portugal. Há um plano grátis, sem chave e sem prazo.</p>
+<p align="center">O <b>KCU Estúdio</b> é um estúdio de vídeo com IA que roda no seu PC com Windows: editor com linha do tempo, legendas animadas, narração e estilos de vídeo prontos.<br/>O aplicativo fala 10 idiomas, com o português do Brasil e o de Portugal. Há um plano grátis, sem chave e sem prazo.</p>
 
 <p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Site</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Baixar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guia</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidade</b></a><br/><sub>Versão mais recente: 1.9.13, 2026‑12‑24</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="A mesma gravação: original e editada com dois dos estilos do aplicativo." src="../assets/clips.webp" width="600"></picture><br/><sub>A mesma gravação: original e editada com dois dos estilos do aplicativo.</sub></p>
 
-<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="O Editor real, como está na versão 1.9.9" src="../assets/editor.webp" width="760"></a><br/><sub>O Editor real, como está na versão 1.9.9</sub></p>
+<p align="center"><a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="O Editor real, como está na versão 1.9.13" src="../assets/editor.webp" width="760"></a><br/><sub>O Editor real, como está na versão 1.9.13</sub></p>
 
 <h2 align="center">Meu homelab</h2>
 
