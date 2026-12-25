@@ -198,7 +198,7 @@
 
 <h2 align="center">In numbers</h2>
 
-<p align="center"><img alt="3055 contributions in a year · 69 active days · 11 public projects · 15 public releases" src="./assets/numbers-en.svg" width="600"></p>
+<p align="center"><img alt="3132 contributions in a year · 69 active days · 11 public projects · 15 public releases" src="./assets/numbers-en.svg" width="600"></p>
 <p align="center"><sub>Languages are measured by file size in my public projects and in KCU Estúdio, without the ready-made packs. It counts code written by AI agents too.</sub></p>
 
 <h2 align="center">🐝 Beyond code</h2>
@@ -206,6 +206,6 @@
 <p align="center">Before the servers, there were the hives. Beekeeping is my profession, and it shaped the way I build: be patient, show up every day, and watch how thousands of small parts work together.<br/>I'm also starting <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, to show how it's done.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/animations/bee-contributions-light.svg"><img alt="Beyond code" src="./assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Each cell is a real day on GitHub: 3055 contributions on 69 active days in the last year. The bee collects pollen where I worked and takes it home.</sub></p>
+<p align="center"><sub>Each cell is a real day on GitHub: 3132 contributions on 69 active days in the last year. The bee collects pollen where I worked and takes it home.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Made in Portugal</sub></p>

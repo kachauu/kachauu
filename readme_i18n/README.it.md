@@ -198,7 +198,7 @@
 
 <h2 align="center">In numeri</h2>
 
-<p align="center"><img alt="3055 contributi in un anno · 69 giorni attivi · 11 progetti pubblici · 15 versioni pubblicate" src="../assets/numbers-it.svg" width="600"></p>
+<p align="center"><img alt="3132 contributi in un anno · 69 giorni attivi · 11 progetti pubblici · 15 versioni pubblicate" src="../assets/numbers-it.svg" width="600"></p>
 <p align="center"><sub>I linguaggi sono misurati in base alla dimensione dei file nei miei progetti pubblici e in KCU Estúdio, senza i pacchetti già pronti. Conta anche il codice scritto dagli agenti IA.</sub></p>
 
 <h2 align="center">🐝 Oltre il codice</h2>
@@ -206,6 +206,6 @@
 <p align="center">Prima dei server sono arrivati gli alveari. L'apicoltura è la mia professione e ha segnato il mio modo di costruire: avere pazienza, esserci ogni giorno e osservare come migliaia di piccole parti lavorano insieme.<br/>Sto anche avviando <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, per mostrare come si fa.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Oltre il codice" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Ogni cella è un giorno reale su GitHub: 3055 contributi in 69 giorni attivi nell'ultimo anno. L'ape raccoglie il polline dove ho lavorato e lo porta a casa.</sub></p>
+<p align="center"><sub>Ogni cella è un giorno reale su GitHub: 3132 contributi in 69 giorni attivi nell'ultimo anno. L'ape raccoglie il polline dove ho lavorato e lo porta a casa.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Fatto in Portogallo</sub></p>
