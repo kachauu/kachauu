@@ -1,5 +1,5 @@
 {
- "contribuicoes": 3132,
+ "contribuicoes": 3133,
  "dias": 69,
  "estudio": {
   "data": "2026-12-24",
@@ -37,5 +37,11 @@
   }
  ],
  "versoes": 15,
- "videos": []
+ "videos": [
+  {
+   "data": "2026-12-25",
+   "id": "sy6nvvUYdME",
+   "titulo": "O meu perfil ficou IRRECONHECÍVEL com IA! (Opus 5.6 + Wan 2.2)"
+  }
+ ]
 }
