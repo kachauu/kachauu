@@ -189,7 +189,7 @@
 
 <h2 align="center">Latest videos</h2>
 
-<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=sy6nvvUYdME"><img alt="O meu perfil ficou IRRECONHECÍVEL com IA! (Opus 5.6 + Wan 2.2)" src="https://i.ytimg.com/vi/sy6nvvUYdME/mqdefault.jpg" width="260"></a><br/>O meu perfil ficou IRRECONHECÍVEL com IA! (Opus 5.6 + Wan 2.2)<br/><sub>2026-12-25</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=sy6nvvUYdME"><img alt="O meu perfil da Steam ficou IRRECONHECÍVEL com IA" src="https://i.ytimg.com/vi/sy6nvvUYdME/mqdefault.jpg" width="260"></a><br/>O meu perfil da Steam ficou IRRECONHECÍVEL com IA<br/><sub>2026-12-25</sub></td></tr></table>
 
 <p align="center"><a href="https://www.youtube.com/@KCUuLab/videos">View all videos</a></p>
 
@@ -204,7 +204,7 @@
 
 <h2 align="center">In numbers</h2>
 
-<p align="center"><img alt="3134 contributions in a year · 70 active days · 11 public projects · 15 public releases" src="./assets/numbers-en.svg" width="600"></p>
+<p align="center"><img alt="3143 contributions in a year · 70 active days · 11 public projects · 15 public releases" src="./assets/numbers-en.svg" width="600"></p>
 <p align="center"><sub>Languages are measured by file size in my public projects and in KCU Estúdio, without the ready-made packs. It counts code written by AI agents too.</sub></p>
 
 <h2 align="center">🐝 Beyond code</h2>
@@ -212,6 +212,6 @@
 <p align="center">Before the servers, there were the hives. Beekeeping is my profession, and it shaped the way I build: be patient, show up every day, and watch how thousands of small parts work together.<br/>I'm also starting <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, to show how it's done.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/animations/bee-contributions-light.svg"><img alt="Beyond code" src="./assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Each cell is a real day on GitHub: 3134 contributions on 70 active days in the last year. The bee collects pollen where I worked and takes it home.</sub></p>
+<p align="center"><sub>Each cell is a real day on GitHub: 3143 contributions on 70 active days in the last year. The bee collects pollen where I worked and takes it home.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Made in Portugal</sub></p>
