@@ -204,7 +204,7 @@
 
 <h2 align="center">En cifras</h2>
 
-<p align="center"><img alt="3133 contribuciones en un año · 69 días activos · 11 proyectos públicos · 15 versiones publicadas" src="../assets/numbers-es.svg" width="600"></p>
+<p align="center"><img alt="3134 contribuciones en un año · 70 días activos · 11 proyectos públicos · 15 versiones publicadas" src="../assets/numbers-es.svg" width="600"></p>
 <p align="center"><sub>Los lenguajes se miden por el tamaño de los archivos en mis proyectos públicos y en KCU Estúdio, sin los paquetes ya hechos. También cuenta el código escrito por los agentes de IA.</sub></p>
 
 <h2 align="center">🐝 Más allá del código</h2>
@@ -212,6 +212,6 @@
 <p align="center">Antes de los servidores llegaron las colmenas. La apicultura es mi profesión y marcó mi forma de construir: tener paciencia, estar ahí cada día y observar cómo miles de piezas pequeñas trabajan juntas.<br/>También estoy empezando <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, para mostrar cómo se hace.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Más allá del código" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Cada celda es un día real en GitHub: 3133 contribuciones en 69 días activos en el último año. La abeja recoge polen donde trabajé y lo lleva a casa.</sub></p>
+<p align="center"><sub>Cada celda es un día real en GitHub: 3134 contribuciones en 70 días activos en el último año. La abeja recoge polen donde trabajé y lo lleva a casa.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Hecho en Portugal</sub></p>
