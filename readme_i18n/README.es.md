@@ -28,7 +28,7 @@
 
 <p align="center"><b>KCU Estúdio</b> es un estudio de vídeo con IA que funciona en tu propio PC con Windows: editor con línea de tiempo, subtítulos animados, narración y estilos de vídeo listos para usar.<br/>La aplicación habla 10 idiomas, con el portugués de Portugal y el de Brasil. Hay un plan gratuito, sin clave y sin límite de tiempo.</p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Web</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descargar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guía</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidad</b></a><br/><sub>Última versión: 1.9.13, 2026‑12‑24</sub></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Web</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descargar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guía</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidad</b></a><br/><sub>Última versión: 1.9.14, 2026‑12‑27</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="La misma grabación: en bruto y editada con dos de los estilos de la aplicación." src="../assets/clips.webp" width="600"></picture><br/><sub>La misma grabación: en bruto y editada con dos de los estilos de la aplicación.</sub></p>
 
@@ -189,14 +189,14 @@
 
 <h2 align="center">Últimos vídeos</h2>
 
-<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=sy6nvvUYdME"><img alt="O meu perfil da Steam ficou IRRECONHECÍVEL com IA" src="https://i.ytimg.com/vi/sy6nvvUYdME/mqdefault.jpg" width="260"></a><br/>O meu perfil da Steam ficou IRRECONHECÍVEL com IA<br/><sub>2026-12-25</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=oOyuBBHfW-s"><img alt="Queria um Luffy 80% anime e a IA falhou 6 vezes" src="https://i.ytimg.com/vi/oOyuBBHfW-s/mqdefault.jpg" width="260"></a><br/>Queria um Luffy 80% anime e a IA falhou 6 vezes<br/><sub>2026-12-27</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=sy6nvvUYdME"><img alt="O meu perfil da Steam ficou IRRECONHECÍVEL com IA" src="https://i.ytimg.com/vi/sy6nvvUYdME/mqdefault.jpg" width="260"></a><br/>O meu perfil da Steam ficou IRRECONHECÍVEL com IA<br/><sub>2026-12-25</sub></td></tr></table>
 
 <p align="center"><a href="https://www.youtube.com/@KCUuLab/videos">Ver todos los vídeos</a></p>
 
 <h2 align="center">Últimas versiones</h2>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.13"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.13</td><td>2026‑12‑24</td></tr>
+  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.14"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.14</td><td>2026‑12‑27</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-painel-pcs/releases/tag/v0.1.0"><b>kcu-painel-pcs</b></a></td><td>v0.1.0</td><td>2026‑12‑13</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-window/releases/tag/v0.3.0"><b>kcu-window</b></a></td><td>v0.3.0: pedidos para um painel de PCs</td><td>2026‑12‑09</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes/releases/tag/ep01"><b>kcu-automacoes</b></a></td><td>ep01: conselho de IAs</td><td>2026‑12‑03</td></tr>
@@ -204,7 +204,7 @@
 
 <h2 align="center">En cifras</h2>
 
-<p align="center"><img alt="3145 contribuciones en un año · 71 días activos · 11 proyectos públicos · 15 versiones publicadas" src="../assets/numbers-es.svg" width="600"></p>
+<p align="center"><img alt="3258 contribuciones en un año · 71 días activos · 11 proyectos públicos · 16 versiones publicadas" src="../assets/numbers-es.svg" width="600"></p>
 <p align="center"><sub>Los lenguajes se miden por el tamaño de los archivos en mis proyectos públicos y en KCU Estúdio, sin los paquetes ya hechos. También cuenta el código escrito por los agentes de IA.</sub></p>
 
 <h2 align="center">🐝 Más allá del código</h2>
@@ -212,6 +212,6 @@
 <p align="center">Antes de los servidores llegaron las colmenas. La apicultura es mi profesión y marcó mi forma de construir: tener paciencia, estar ahí cada día y observar cómo miles de piezas pequeñas trabajan juntas.<br/>También estoy empezando <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, para mostrar cómo se hace.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Más allá del código" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Cada celda es un día real en GitHub: 3145 contribuciones en 71 días activos en el último año. La abeja recoge polen donde trabajé y lo lleva a casa.</sub></p>
+<p align="center"><sub>Cada celda es un día real en GitHub: 3258 contribuciones en 71 días activos en el último año. La abeja recoge polen donde trabajé y lo lleva a casa.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Hecho en Portugal</sub></p>

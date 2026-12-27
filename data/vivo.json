@@ -1,18 +1,18 @@
 {
- "contribuicoes": 3145,
+ "contribuicoes": 3258,
  "dias": 71,
  "estudio": {
-  "data": "2026-12-24",
-  "versao": "1.9.13"
+  "data": "2026-12-27",
+  "versao": "1.9.14"
  },
  "projetos": 11,
  "releases": [
   {
-   "data": "2026-12-24",
-   "nome": "KCU Estúdio 1.9.13",
+   "data": "2026-12-27",
+   "nome": "KCU Estúdio 1.9.14",
    "projeto": "kcu-studio",
    "repo": "KCU-Estudio/kcu-studio",
-   "versao": "v1.9.13"
+   "versao": "v1.9.14"
   },
   {
    "data": "2026-12-13",
@@ -36,8 +36,13 @@
    "versao": "ep01"
   }
  ],
- "versoes": 15,
+ "versoes": 16,
  "videos": [
+  {
+   "data": "2026-12-27",
+   "id": "oOyuBBHfW-s",
+   "titulo": "Queria um Luffy 80% anime e a IA falhou 6 vezes"
+  },
   {
    "data": "2026-12-26",
    "id": "Bv1ta1dlm-s",

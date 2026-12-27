@@ -28,7 +28,7 @@
 
 <p align="center"><b>KCU Estúdio</b> is an AI video studio that runs on your own Windows PC: timeline editor, animated captions, narration and ready-made video styles.<br/>The app speaks 10 languages, with Portuguese from Portugal and from Brazil. There is a free plan with no key and no time limit.</p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Website</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Download</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guide</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Community</b></a><br/><sub>Latest version: 1.9.13, 2026‑12‑24</sub></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Website</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Download</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guide</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Community</b></a><br/><sub>Latest version: 1.9.14, 2026‑12‑27</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/clips-static.webp"><img alt="The same recording: raw, and edited with two of the app&#x27;s styles." src="./assets/clips.webp" width="600"></picture><br/><sub>The same recording: raw, and edited with two of the app's styles.</sub></p>
 
@@ -189,14 +189,14 @@
 
 <h2 align="center">Latest videos</h2>
 
-<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=sy6nvvUYdME"><img alt="O meu perfil da Steam ficou IRRECONHECÍVEL com IA" src="https://i.ytimg.com/vi/sy6nvvUYdME/mqdefault.jpg" width="260"></a><br/>O meu perfil da Steam ficou IRRECONHECÍVEL com IA<br/><sub>2026-12-25</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=oOyuBBHfW-s"><img alt="Queria um Luffy 80% anime e a IA falhou 6 vezes" src="https://i.ytimg.com/vi/oOyuBBHfW-s/mqdefault.jpg" width="260"></a><br/>Queria um Luffy 80% anime e a IA falhou 6 vezes<br/><sub>2026-12-27</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=sy6nvvUYdME"><img alt="O meu perfil da Steam ficou IRRECONHECÍVEL com IA" src="https://i.ytimg.com/vi/sy6nvvUYdME/mqdefault.jpg" width="260"></a><br/>O meu perfil da Steam ficou IRRECONHECÍVEL com IA<br/><sub>2026-12-25</sub></td></tr></table>
 
 <p align="center"><a href="https://www.youtube.com/@KCUuLab/videos">View all videos</a></p>
 
 <h2 align="center">Latest releases</h2>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.13"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.13</td><td>2026‑12‑24</td></tr>
+  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.14"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.14</td><td>2026‑12‑27</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-painel-pcs/releases/tag/v0.1.0"><b>kcu-painel-pcs</b></a></td><td>v0.1.0</td><td>2026‑12‑13</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-window/releases/tag/v0.3.0"><b>kcu-window</b></a></td><td>v0.3.0: pedidos para um painel de PCs</td><td>2026‑12‑09</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes/releases/tag/ep01"><b>kcu-automacoes</b></a></td><td>ep01: conselho de IAs</td><td>2026‑12‑03</td></tr>
@@ -204,7 +204,7 @@
 
 <h2 align="center">In numbers</h2>
 
-<p align="center"><img alt="3145 contributions in a year · 71 active days · 11 public projects · 15 public releases" src="./assets/numbers-en.svg" width="600"></p>
+<p align="center"><img alt="3258 contributions in a year · 71 active days · 11 public projects · 16 public releases" src="./assets/numbers-en.svg" width="600"></p>
 <p align="center"><sub>Languages are measured by file size in my public projects and in KCU Estúdio, without the ready-made packs. It counts code written by AI agents too.</sub></p>
 
 <h2 align="center">🐝 Beyond code</h2>
@@ -212,6 +212,6 @@
 <p align="center">Before the servers, there were the hives. Beekeeping is my profession, and it shaped the way I build: be patient, show up every day, and watch how thousands of small parts work together.<br/>I'm also starting <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, to show how it's done.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/animations/bee-contributions-light.svg"><img alt="Beyond code" src="./assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Each cell is a real day on GitHub: 3145 contributions on 71 active days in the last year. The bee collects pollen where I worked and takes it home.</sub></p>
+<p align="center"><sub>Each cell is a real day on GitHub: 3258 contributions on 71 active days in the last year. The bee collects pollen where I worked and takes it home.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Made in Portugal</sub></p>
