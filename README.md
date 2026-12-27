@@ -19,7 +19,7 @@
 
 <table align="center">
   <tr><td width="50%" align="center" valign="top"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="KCU Estúdio" src="./assets/cards/studio.webp" width="400"></a><br/>AI video creation and editing for Windows.<br/><sub>● Active development</sub></td><td width="50%" align="center" valign="top"><a href="https://lab.gguerreiro232.com/"><img alt="KCU Lab" src="./assets/cards/lab.webp" width="400"></a><br/>Homelab, local AI and free tools.<br/><sub>● Free tools, public code</sub></td></tr>
-  <tr><td width="50%" align="center" valign="top"><a href="https://services.gguerreiro232.com/"><img alt="KCU Services" src="./assets/cards/services.webp" width="400"></a><br/>Guides and apps to protect your home and server.<br/><sub>● Available</sub></td><td width="50%" align="center" valign="top"><a href="https://github.com/KCUuLAB/kcu-agentes"><img alt="kcu-agentes" src="./assets/cards/agents.webp" width="400"></a><br/>How my team of AI agents is organised.<br/><sub>● Public guide</sub></td></tr>
+  <tr><td width="50%" align="center" valign="top"><a href="https://services.gguerreiro232.com/"><img alt="KCU Services" src="./assets/cards/services.webp" width="400"></a><br/>Guides and apps to protect your home and server.<br/><sub>● Sales paused</sub></td><td width="50%" align="center" valign="top"><a href="https://github.com/KCUuLAB/kcu-agentes"><img alt="kcu-agentes" src="./assets/cards/agents.webp" width="400"></a><br/>How my team of AI agents is organised.<br/><sub>● Public guide</sub></td></tr>
 </table>
 
 <h2 align="center">KCU Estúdio</h2>

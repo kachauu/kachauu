@@ -19,7 +19,7 @@
 
 <table align="center">
   <tr><td width="50%" align="center" valign="top"><a href="https://lab.gguerreiro232.com/estudio/"><img alt="KCU Estúdio" src="../assets/cards/studio.webp" width="400"></a><br/>Création et montage vidéo avec l'IA, pour Windows.<br/><sub>● En développement actif</sub></td><td width="50%" align="center" valign="top"><a href="https://lab.gguerreiro232.com/"><img alt="KCU Lab" src="../assets/cards/lab.webp" width="400"></a><br/>Homelab, IA locale et outils gratuits.<br/><sub>● Outils gratuits, code consultable</sub></td></tr>
-  <tr><td width="50%" align="center" valign="top"><a href="https://services.gguerreiro232.com/"><img alt="KCU Services" src="../assets/cards/services.webp" width="400"></a><br/>Guides et applications pour protéger la maison et le serveur.<br/><sub>● Disponible</sub></td><td width="50%" align="center" valign="top"><a href="https://github.com/KCUuLAB/kcu-agentes"><img alt="kcu-agentes" src="../assets/cards/agents.webp" width="400"></a><br/>Comment mon équipe d'agents IA est organisée.<br/><sub>● Guide public</sub></td></tr>
+  <tr><td width="50%" align="center" valign="top"><a href="https://services.gguerreiro232.com/"><img alt="KCU Services" src="../assets/cards/services.webp" width="400"></a><br/>Guides et applications pour protéger la maison et le serveur.<br/><sub>● Ventes en pause</sub></td><td width="50%" align="center" valign="top"><a href="https://github.com/KCUuLAB/kcu-agentes"><img alt="kcu-agentes" src="../assets/cards/agents.webp" width="400"></a><br/>Comment mon équipe d'agents IA est organisée.<br/><sub>● Guide public</sub></td></tr>
 </table>
 
 <h2 align="center">KCU Estúdio</h2>
