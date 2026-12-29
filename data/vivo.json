@@ -1,5 +1,5 @@
 {
- "contribuicoes": 3266,
+ "contribuicoes": 3302,
  "dias": 72,
  "estudio": {
   "data": "2026-12-28",
@@ -39,6 +39,11 @@
  "versoes": 17,
  "videos": [
   {
+   "data": "2026-12-28",
+   "id": "v7MJbwdzUes",
+   "titulo": "54 dólares de IA num perfil da Steam. Compensa?"
+  },
+  {
    "data": "2026-12-27",
    "id": "oOyuBBHfW-s",
    "titulo": "Queria um Luffy 80% anime e a IA falhou 6 vezes"
@@ -47,11 +52,6 @@
    "data": "2026-12-26",
    "id": "Bv1ta1dlm-s",
    "titulo": "Pedi ao Opus 5.6 um perfil da Steam do Luffy"
-  },
-  {
-   "data": "2026-12-25",
-   "id": "sy6nvvUYdME",
-   "titulo": "O meu perfil da Steam ficou IRRECONHECÍVEL com IA"
   }
  ]
 }

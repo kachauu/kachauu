@@ -189,7 +189,7 @@
 
 <h2 align="center">Dernières vidéos</h2>
 
-<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=oOyuBBHfW-s"><img alt="Queria um Luffy 80% anime e a IA falhou 6 vezes" src="https://i.ytimg.com/vi/oOyuBBHfW-s/mqdefault.jpg" width="260"></a><br/>Queria um Luffy 80% anime e a IA falhou 6 vezes<br/><sub>2026-12-27</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=sy6nvvUYdME"><img alt="O meu perfil da Steam ficou IRRECONHECÍVEL com IA" src="https://i.ytimg.com/vi/sy6nvvUYdME/mqdefault.jpg" width="260"></a><br/>O meu perfil da Steam ficou IRRECONHECÍVEL com IA<br/><sub>2026-12-25</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=v7MJbwdzUes"><img alt="54 dólares de IA num perfil da Steam. Compensa?" src="https://i.ytimg.com/vi/v7MJbwdzUes/mqdefault.jpg" width="260"></a><br/>54 dólares de IA num perfil da Steam. Compensa?<br/><sub>2026-12-28</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=oOyuBBHfW-s"><img alt="Queria um Luffy 80% anime e a IA falhou 6 vezes" src="https://i.ytimg.com/vi/oOyuBBHfW-s/mqdefault.jpg" width="260"></a><br/>Queria um Luffy 80% anime e a IA falhou 6 vezes<br/><sub>2026-12-27</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td></tr></table>
 
 <p align="center"><a href="https://www.youtube.com/@KCUuLab/videos">Voir toutes les vidéos</a></p>
 
@@ -204,7 +204,7 @@
 
 <h2 align="center">En chiffres</h2>
 
-<p align="center"><img alt="3266 contributions en un an · 72 jours actifs · 11 projets publics · 17 versions publiées" src="../assets/numbers-fr.svg" width="600"></p>
+<p align="center"><img alt="3302 contributions en un an · 72 jours actifs · 11 projets publics · 17 versions publiées" src="../assets/numbers-fr.svg" width="600"></p>
 <p align="center"><sub>Les langages sont mesurés selon la taille des fichiers de mes projets publics et de KCU Estúdio, sans les packs prêts à l'emploi. Le code écrit par les agents IA est aussi compté.</sub></p>
 
 <h2 align="center">🐝 Au-delà du code</h2>
@@ -212,6 +212,6 @@
 <p align="center">Avant les serveurs, il y a eu les ruches. L'apiculture est mon métier et elle a façonné ma manière de construire : être patient, être là chaque jour et observer comment des milliers de petites pièces travaillent ensemble.<br/>Je lance aussi <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, pour montrer comment on fait.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Au-delà du code" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Chaque cellule est un vrai jour sur GitHub : 3266 contributions sur 72 jours actifs au cours de la dernière année. L'abeille récolte le pollen là où j'ai travaillé et le rapporte à la ruche.</sub></p>
+<p align="center"><sub>Chaque cellule est un vrai jour sur GitHub : 3302 contributions sur 72 jours actifs au cours de la dernière année. L'abeille récolte le pollen là où j'ai travaillé et le rapporte à la ruche.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Fait au Portugal</sub></p>

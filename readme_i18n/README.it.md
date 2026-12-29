@@ -189,7 +189,7 @@
 
 <h2 align="center">Ultimi video</h2>
 
-<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=oOyuBBHfW-s"><img alt="Queria um Luffy 80% anime e a IA falhou 6 vezes" src="https://i.ytimg.com/vi/oOyuBBHfW-s/mqdefault.jpg" width="260"></a><br/>Queria um Luffy 80% anime e a IA falhou 6 vezes<br/><sub>2026-12-27</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=sy6nvvUYdME"><img alt="O meu perfil da Steam ficou IRRECONHECÍVEL com IA" src="https://i.ytimg.com/vi/sy6nvvUYdME/mqdefault.jpg" width="260"></a><br/>O meu perfil da Steam ficou IRRECONHECÍVEL com IA<br/><sub>2026-12-25</sub></td></tr></table>
+<table align="center"><tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=v7MJbwdzUes"><img alt="54 dólares de IA num perfil da Steam. Compensa?" src="https://i.ytimg.com/vi/v7MJbwdzUes/mqdefault.jpg" width="260"></a><br/>54 dólares de IA num perfil da Steam. Compensa?<br/><sub>2026-12-28</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=oOyuBBHfW-s"><img alt="Queria um Luffy 80% anime e a IA falhou 6 vezes" src="https://i.ytimg.com/vi/oOyuBBHfW-s/mqdefault.jpg" width="260"></a><br/>Queria um Luffy 80% anime e a IA falhou 6 vezes<br/><sub>2026-12-27</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Bv1ta1dlm-s"><img alt="Pedi ao Opus 5.6 um perfil da Steam do Luffy" src="https://i.ytimg.com/vi/Bv1ta1dlm-s/mqdefault.jpg" width="260"></a><br/>Pedi ao Opus 5.6 um perfil da Steam do Luffy<br/><sub>2026-12-26</sub></td></tr></table>
 
 <p align="center"><a href="https://www.youtube.com/@KCUuLab/videos">Vedi tutti i video</a></p>
 
@@ -204,7 +204,7 @@
 
 <h2 align="center">In numeri</h2>
 
-<p align="center"><img alt="3266 contributi in un anno · 72 giorni attivi · 11 progetti pubblici · 17 versioni pubblicate" src="../assets/numbers-it.svg" width="600"></p>
+<p align="center"><img alt="3302 contributi in un anno · 72 giorni attivi · 11 progetti pubblici · 17 versioni pubblicate" src="../assets/numbers-it.svg" width="600"></p>
 <p align="center"><sub>I linguaggi sono misurati in base alla dimensione dei file nei miei progetti pubblici e in KCU Estúdio, senza i pacchetti già pronti. Conta anche il codice scritto dagli agenti IA.</sub></p>
 
 <h2 align="center">🐝 Oltre il codice</h2>
@@ -212,6 +212,6 @@
 <p align="center">Prima dei server sono arrivati gli alveari. L'apicoltura è la mia professione e ha segnato il mio modo di costruire: avere pazienza, esserci ogni giorno e osservare come migliaia di piccole parti lavorano insieme.<br/>Sto anche avviando <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, per mostrare come si fa.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Oltre il codice" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Ogni cella è un giorno reale su GitHub: 3266 contributi in 72 giorni attivi nell'ultimo anno. L'ape raccoglie il polline dove ho lavorato e lo porta a casa.</sub></p>
+<p align="center"><sub>Ogni cella è un giorno reale su GitHub: 3302 contributi in 72 giorni attivi nell'ultimo anno. L'ape raccoglie il polline dove ho lavorato e lo porta a casa.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Fatto in Portogallo</sub></p>
