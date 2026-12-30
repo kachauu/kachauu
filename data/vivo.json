@@ -1,18 +1,18 @@
 {
- "contribuicoes": 3304,
- "dias": 73,
+ "contribuicoes": 3307,
+ "dias": 74,
  "estudio": {
-  "data": "2026-12-28",
-  "versao": "1.9.15"
+  "data": "2026-12-30",
+  "versao": "1.9.16"
  },
  "projetos": 11,
  "releases": [
   {
-   "data": "2026-12-28",
-   "nome": "KCU Estúdio 1.9.15",
+   "data": "2026-12-30",
+   "nome": "KCU Estúdio 1.9.16",
    "projeto": "kcu-studio",
    "repo": "KCU-Estudio/kcu-studio",
-   "versao": "v1.9.15"
+   "versao": "v1.9.16"
   },
   {
    "data": "2026-12-13",
@@ -36,7 +36,7 @@
    "versao": "ep01"
   }
  ],
- "versoes": 17,
+ "versoes": 18,
  "videos": [
   {
    "data": "2026-12-28",

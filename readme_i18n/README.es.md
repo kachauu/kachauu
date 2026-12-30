@@ -28,7 +28,7 @@
 
 <p align="center"><b>KCU Estúdio</b> es un estudio de vídeo con IA que funciona en tu propio PC con Windows: editor con línea de tiempo, subtítulos animados, narración y estilos de vídeo listos para usar.<br/>La aplicación habla 10 idiomas, con el portugués de Portugal y el de Brasil. Hay un plan gratuito, sin clave y sin límite de tiempo.</p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Web</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descargar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guía</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidad</b></a><br/><sub>Última versión: 1.9.15, 2026‑12‑28</sub></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Web</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descargar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guía</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidad</b></a><br/><sub>Última versión: 1.9.16, 2026‑12‑30</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="La misma grabación: en bruto y editada con dos de los estilos de la aplicación." src="../assets/clips.webp" width="600"></picture><br/><sub>La misma grabación: en bruto y editada con dos de los estilos de la aplicación.</sub></p>
 
@@ -196,7 +196,7 @@
 <h2 align="center">Últimas versiones</h2>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.15"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.15</td><td>2026‑12‑28</td></tr>
+  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.16"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.16</td><td>2026‑12‑30</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-painel-pcs/releases/tag/v0.1.0"><b>kcu-painel-pcs</b></a></td><td>v0.1.0</td><td>2026‑12‑13</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-window/releases/tag/v0.3.0"><b>kcu-window</b></a></td><td>v0.3.0: pedidos para um painel de PCs</td><td>2026‑12‑09</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes/releases/tag/ep01"><b>kcu-automacoes</b></a></td><td>ep01: conselho de IAs</td><td>2026‑12‑03</td></tr>
@@ -204,7 +204,7 @@
 
 <h2 align="center">En cifras</h2>
 
-<p align="center"><img alt="3304 contribuciones en un año · 73 días activos · 11 proyectos públicos · 17 versiones publicadas" src="../assets/numbers-es.svg" width="600"></p>
+<p align="center"><img alt="3307 contribuciones en un año · 74 días activos · 11 proyectos públicos · 18 versiones publicadas" src="../assets/numbers-es.svg" width="600"></p>
 <p align="center"><sub>Los lenguajes se miden por el tamaño de los archivos en mis proyectos públicos y en KCU Estúdio, sin los paquetes ya hechos. También cuenta el código escrito por los agentes de IA.</sub></p>
 
 <h2 align="center">🐝 Más allá del código</h2>
@@ -212,6 +212,6 @@
 <p align="center">Antes de los servidores llegaron las colmenas. La apicultura es mi profesión y marcó mi forma de construir: tener paciencia, estar ahí cada día y observar cómo miles de piezas pequeñas trabajan juntas.<br/>También estoy empezando <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, para mostrar cómo se hace.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Más allá del código" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Cada celda es un día real en GitHub: 3304 contribuciones en 73 días activos en el último año. La abeja recoge polen donde trabajé y lo lleva a casa.</sub></p>
+<p align="center"><sub>Cada celda es un día real en GitHub: 3307 contribuciones en 74 días activos en el último año. La abeja recoge polen donde trabajé y lo lleva a casa.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Hecho en Portugal</sub></p>

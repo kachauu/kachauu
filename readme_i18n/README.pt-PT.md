@@ -28,7 +28,7 @@
 
 <p align="center">O <b>KCU Estúdio</b> é um estúdio de vídeo com IA que corre no teu PC com Windows: editor com linha do tempo, legendas animadas, narração e estilos de vídeo prontos.<br/>A app fala 10 línguas, com o português de Portugal e o do Brasil. Há um plano Grátis, sem key e sem prazo.</p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Site</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descarregar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guia</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidade</b></a><br/><sub>Versão mais recente: 1.9.15, 2026‑12‑28</sub></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>Site</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>Descarregar</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio"><b>Guia</b></a> · <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><b>Comunidade</b></a><br/><sub>Versão mais recente: 1.9.16, 2026‑12‑30</sub></p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/clips-static.webp"><img alt="A mesma gravação: em bruto e editada com dois dos estilos da app." src="../assets/clips.webp" width="600"></picture><br/><sub>A mesma gravação: em bruto e editada com dois dos estilos da app.</sub></p>
 
@@ -196,7 +196,7 @@
 <h2 align="center">Últimas versões</h2>
 
 <table align="center">
-  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.15"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.15</td><td>2026‑12‑28</td></tr>
+  <tr><td><a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/v1.9.16"><b>kcu-studio</b></a></td><td>KCU Estúdio 1.9.16</td><td>2026‑12‑30</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-painel-pcs/releases/tag/v0.1.0"><b>kcu-painel-pcs</b></a></td><td>v0.1.0</td><td>2026‑12‑13</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-window/releases/tag/v0.3.0"><b>kcu-window</b></a></td><td>v0.3.0: pedidos para um painel de PCs</td><td>2026‑12‑09</td></tr>
   <tr><td><a href="https://github.com/KCUuLAB/kcu-automacoes/releases/tag/ep01"><b>kcu-automacoes</b></a></td><td>ep01: conselho de IAs</td><td>2026‑12‑03</td></tr>
@@ -204,7 +204,7 @@
 
 <h2 align="center">Em números</h2>
 
-<p align="center"><img alt="3304 contribuições num ano · 73 dias ativos · 11 projetos públicos · 17 versões publicadas" src="../assets/numbers-pt-PT.svg" width="600"></p>
+<p align="center"><img alt="3307 contribuições num ano · 74 dias ativos · 11 projetos públicos · 18 versões publicadas" src="../assets/numbers-pt-PT.svg" width="600"></p>
 <p align="center"><sub>As linguagens são medidas pelo tamanho dos ficheiros nos meus projetos públicos e no KCU Estúdio, sem os packs prontos. Conta também o código escrito pelos agentes de IA.</sub></p>
 
 <h2 align="center">🐝 Fora do código</h2>
@@ -212,6 +212,6 @@
 <p align="center">Antes dos servidores vieram as colmeias. A apicultura é a minha profissão e marcou a forma como construo: ter paciência, aparecer todos os dias e reparar em como milhares de peças pequenas trabalham juntas.<br/>Estou também a começar o <a href="https://mel.gguerreiro232.com/">Mel da Serra</a>, para mostrar como se faz.</p>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/animations/bee-contributions-static.svg"><source media="(prefers-color-scheme: light)" srcset="../assets/animations/bee-contributions-light.svg"><img alt="Fora do código" src="../assets/animations/bee-contributions-dark.svg" width="900"></picture></p>
-<p align="center"><sub>Cada célula é um dia verdadeiro no GitHub: 3304 contribuições em 73 dias ativos no último ano. A abelha recolhe pólen onde trabalhei e leva-o para casa.</sub></p>
+<p align="center"><sub>Cada célula é um dia verdadeiro no GitHub: 3307 contribuições em 74 dias ativos no último ano. A abelha recolhe pólen onde trabalhei e leva-o para casa.</sub></p>
 
 <p align="center"><sub><a href="https://github.com/KCU-Estudio">KCU Estúdio</a> · <a href="https://github.com/KCUuLAB">KCU Lab</a> · <a href="https://github.com/KCUServices">KCU Services</a> · Feito em Portugal</sub></p>
